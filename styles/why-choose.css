@@ -1,0 +1,74 @@
+.why-choose {
+  padding: 2rem 1.25rem;
+  background: #f7f8fb;
+}
+
+.why-choose__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.why-choose__title {
+  margin: 0 0 1rem;
+  font-family: "Montserrat", system-ui, sans-serif;
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: #1d2f50;
+}
+
+.why-choose__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.why-card {
+  padding: 1rem 0.9rem 0.95rem;
+  border: 1px solid #dfe5ef;
+  border-radius: 14px;
+  background: #fff;
+  text-align: center;
+}
+
+.why-card__image {
+  width: min(100%, 130px);
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.why-card__label {
+  margin: 0.7rem 0 0;
+  font-family: "Montserrat", system-ui, sans-serif;
+  font-size: 1rem;
+  color: #1d2f50;
+}
+
+@media (max-width: 900px) {
+  .why-choose__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .why-choose {
+    padding: 1.45rem 0.85rem;
+  }
+
+  .why-choose__title {
+    font-size: 1.35rem;
+  }
+
+  .why-choose__grid {
+    grid-template-columns: 1fr;
+    gap: 0.7rem;
+  }
+
+  .why-card {
+    padding: 0.85rem 0.75rem;
+  }
+
+  .why-card__label {
+    font-size: 0.94rem;
+  }
+}

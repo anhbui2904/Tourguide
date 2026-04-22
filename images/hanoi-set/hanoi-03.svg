@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240">
+  <rect width="320" height="240" fill="#d7ebff"/>
+  <rect y="170" width="320" height="70" fill="#a1d884"/>
+  <rect x="40" y="90" width="34" height="80" fill="#c2884f"/>
+  <rect x="84" y="75" width="34" height="95" fill="#b87846"/>
+  <rect x="128" y="82" width="34" height="88" fill="#a96c3f"/>
+  <rect x="172" y="96" width="34" height="74" fill="#c2884f"/>
+  <text x="16" y="28" font-family="Arial" font-size="18" fill="#113657">Old Quarter</text>
+</svg>

@@ -1,0 +1,103 @@
+.final-cta {
+  padding: 2.2rem 1.25rem 3rem;
+  background: #ffffff;
+}
+
+.final-cta__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.4rem 1.3rem;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #173d69 0%, #235d98 58%, #2f7bc7 100%);
+  box-shadow: 0 18px 34px rgba(19, 55, 94, 0.24);
+}
+
+.final-cta__eyebrow {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.82);
+  font-family: "Montserrat", system-ui, sans-serif;
+  font-size: 0.83rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+}
+
+.final-cta__title {
+  margin: 0.45rem 0 1.1rem;
+  color: #fff;
+  font-family: "Montserrat", system-ui, sans-serif;
+  font-size: clamp(1.2rem, 2.3vw, 1.7rem);
+  line-height: 1.3;
+}
+
+.final-cta__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+
+.final-cta__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-family: "Montserrat", system-ui, sans-serif;
+  font-weight: 700;
+  font-size: 0.9rem;
+  border-radius: 999px;
+  padding: 0.62rem 1.2rem;
+  border: 2px solid transparent;
+  transition: transform 0.15s ease, filter 0.15s ease, box-shadow 0.15s ease;
+}
+
+.final-cta__btn:hover {
+  transform: translateY(-1px);
+}
+
+.final-cta__btn:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+.final-cta__btn--primary {
+  color: #173d69;
+  background: #ffffff;
+  box-shadow: 0 8px 16px rgba(8, 27, 48, 0.22);
+}
+
+.final-cta__btn--primary:hover {
+  filter: brightness(0.96);
+}
+
+.final-cta__btn--secondary {
+  color: #fff;
+  background: transparent;
+  border-color: rgba(255, 255, 255, 0.7);
+}
+
+.final-cta__btn--secondary:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+@media (max-width: 600px) {
+  .final-cta {
+    padding: 1.55rem 0.85rem 2rem;
+  }
+
+  .final-cta__inner {
+    padding: 1rem 0.9rem;
+    border-radius: 14px;
+  }
+
+  .final-cta__title {
+    margin-bottom: 0.8rem;
+  }
+
+  .final-cta__actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .final-cta__btn {
+    width: 100%;
+  }
+}

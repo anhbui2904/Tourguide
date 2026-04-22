@@ -1,0 +1,332 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Montserrat", system-ui, sans-serif;
+  background: #f5f7fb;
+  color: #1d2f50;
+}
+
+a {
+  color: inherit;
+}
+
+.contact-header {
+  background: #fff;
+  border-bottom: 1px solid #dfe5ef;
+}
+
+.contact-header__inner,
+.contact-hero__inner,
+.contact-main__inner,
+.contact-faq__inner,
+.contact-cta__inner,
+.contact-footer__inner {
+  width: min(1100px, 100% - 2.5rem);
+  margin: 0 auto;
+}
+
+.contact-header__inner {
+  min-height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.contact-header__logo {
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.contact-header__nav {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.92rem;
+}
+
+.contact-header__nav a {
+  text-decoration: none;
+}
+
+.contact-header__nav a:hover {
+  text-decoration: underline;
+}
+
+.contact-hero {
+  padding: 2.3rem 0 2rem;
+}
+
+.contact-hero__inner {
+  background: #fff;
+  border: 1px solid #dfe5ef;
+  border-radius: 14px;
+  padding: 1.4rem;
+}
+
+.contact-hero__eyebrow {
+  margin: 0;
+  letter-spacing: 0.08em;
+  font-size: 0.84rem;
+  font-weight: 700;
+}
+
+.contact-hero h1 {
+  margin: 0.5rem 0 0.7rem;
+  font-size: clamp(1.3rem, 2.4vw, 1.8rem);
+}
+
+.contact-hero p {
+  margin: 0.3rem 0;
+}
+
+.contact-hero ul {
+  margin: 0.55rem 0 1rem;
+  padding-left: 1.1rem;
+  line-height: 1.7;
+}
+
+.contact-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  padding: 0.62rem 1.15rem;
+  text-decoration: none;
+  border: 2px solid transparent;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.btn--primary {
+  background: #1e6fd9;
+  color: #fff;
+}
+
+.btn--secondary {
+  background: #e9eff8;
+  color: #1d2f50;
+}
+
+.btn--whatsapp {
+  background: #25d366;
+  color: #fff;
+}
+
+.contact-main {
+  padding-bottom: 2rem;
+}
+
+.contact-main__inner {
+  display: grid;
+  grid-template-columns: 1.8fr 1fr;
+  gap: 1rem;
+}
+
+.contact-form-card,
+.quick-contact-card {
+  background: #fff;
+  border: 1px solid #dfe5ef;
+  border-radius: 14px;
+  padding: 1.2rem;
+}
+
+.contact-form-card h2,
+.quick-contact-card h2,
+.contact-faq h2,
+.contact-cta h2 {
+  margin: 0 0 0.8rem;
+  font-size: 1.1rem;
+}
+
+.contact-form {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.contact-form label {
+  display: grid;
+  gap: 0.38rem;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  border: 1px solid #cfd9e8;
+  border-radius: 8px;
+  padding: 0.58rem 0.72rem;
+  font: inherit;
+  font-size: 0.9rem;
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.quick-contact-card dl {
+  margin: 0;
+  display: grid;
+  gap: 0.8rem;
+}
+
+.quick-contact-card dt {
+  font-weight: 700;
+  font-size: 0.86rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.quick-contact-card dd {
+  margin: 0.15rem 0 0;
+  font-size: 0.95rem;
+}
+
+.quick-contact-card__note {
+  margin: 1rem 0 0;
+  padding-top: 0.9rem;
+  border-top: 1px solid #e5ebf3;
+  color: #4d607d;
+  font-size: 0.9rem;
+}
+
+.contact-faq {
+  padding-bottom: 2rem;
+}
+
+.contact-faq__inner {
+  background: #fff;
+  border: 1px solid #dfe5ef;
+  border-radius: 14px;
+  padding: 1.2rem;
+}
+
+.contact-faq details {
+  border-top: 1px solid #e6ecf5;
+  padding: 0.8rem 0;
+}
+
+.contact-faq details:first-of-type {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.contact-faq summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.contact-faq p {
+  margin: 0.55rem 0 0;
+  color: #4d607d;
+}
+
+.contact-cta {
+  padding-bottom: 2.3rem;
+}
+
+.contact-cta__inner {
+  background: linear-gradient(135deg, #183e6a 0%, #2f7bc7 100%);
+  color: #fff;
+  border-radius: 14px;
+  padding: 1.35rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem;
+}
+
+.contact-cta h2 {
+  margin: 0;
+}
+
+.contact-footer {
+  background: #fff;
+  border-top: 1px solid #dfe5ef;
+}
+
+.contact-footer__inner {
+  min-height: 64px;
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  flex-wrap: wrap;
+  font-size: 0.9rem;
+}
+
+.contact-footer__inner a {
+  text-decoration: none;
+}
+
+.contact-footer__inner a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 860px) {
+  .contact-main__inner {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .contact-cta__inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 560px) {
+  .contact-header__inner,
+  .contact-hero__inner,
+  .contact-main__inner,
+  .contact-faq__inner,
+  .contact-cta__inner,
+  .contact-footer__inner {
+    width: min(1100px, 100% - 1.5rem);
+  }
+
+  .contact-header__inner {
+    padding: 0.65rem 0;
+    align-items: flex-start;
+    gap: 0.45rem;
+  }
+
+  .contact-header__nav {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  .contact-hero {
+    padding: 1.35rem 0 1.1rem;
+  }
+
+  .contact-hero__inner,
+  .contact-form-card,
+  .quick-contact-card,
+  .contact-faq__inner,
+  .contact-cta__inner {
+    padding: 0.9rem;
+  }
+
+  .contact-form-card h2,
+  .quick-contact-card h2,
+  .contact-faq h2,
+  .contact-cta h2 {
+    font-size: 1rem;
+  }
+}

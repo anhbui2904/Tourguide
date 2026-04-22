@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240">
+  <rect width="320" height="240" fill="#e3eef6"/>
+  <rect y="168" width="320" height="72" fill="#9ed08a"/>
+  <rect x="102" y="92" width="116" height="76" fill="#adbcc8"/>
+  <rect x="122" y="72" width="76" height="22" fill="#95a6b3"/>
+  <rect x="142" y="108" width="36" height="60" fill="#8295a4"/>
+  <text x="16" y="28" font-family="Arial" font-size="18" fill="#28445b">City Gate</text>
+</svg>

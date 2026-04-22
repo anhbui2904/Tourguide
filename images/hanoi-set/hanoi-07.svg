@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240">
+  <rect width="320" height="240" fill="#c9ecff"/>
+  <rect y="176" width="320" height="64" fill="#7dcf77"/>
+  <ellipse cx="80" cy="154" rx="46" ry="24" fill="#58a7d3"/>
+  <ellipse cx="180" cy="150" rx="58" ry="26" fill="#4b9bc9"/>
+  <ellipse cx="268" cy="156" rx="36" ry="20" fill="#61add8"/>
+  <text x="16" y="28" font-family="Arial" font-size="18" fill="#104064">City Lakes</text>
+</svg>

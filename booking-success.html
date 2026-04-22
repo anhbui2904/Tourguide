@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Booking Request Received | Tourguide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/booking-success.css" />
+  </head>
+  <body>
+    <header class="success-header">
+      <div class="success-header__inner">
+        <a class="success-header__logo" href="index.html">Logo</a>
+        <nav class="success-header__nav" aria-label="Success page navigation">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">|</span>
+          <a href="contact.html">Contact</a>
+          <span aria-hidden="true">|</span>
+          <a href="https://wa.me/84842204679" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="success-page">
+      <section class="success-hero">
+        <div class="success-hero__icon" aria-hidden="true">✓</div>
+        <h1>Booking request received</h1>
+        <p>Thank you. We have received your request for this tour.</p>
+        <p>We will contact you shortly by WhatsApp or email.</p>
+        <div class="success-hero__actions">
+          <a href="index.html">Back to Home</a>
+          <a href="contact.html">Contact us</a>
+        </div>
+      </section>
+
+      <section class="success-card" aria-labelledby="summary-title">
+        <h2 id="summary-title">Booking Summary</h2>
+        <dl class="success-summary" id="success-summary-root"></dl>
+      </section>
+
+      <section class="success-card" aria-labelledby="next-steps-title">
+        <h2 id="next-steps-title">What Happens Next</h2>
+        <ol class="success-steps">
+          <li>We review your request</li>
+          <li>We confirm availability</li>
+          <li>We contact you with final details</li>
+        </ol>
+      </section>
+
+      <section class="success-help">
+        <h2>Need help now?</h2>
+        <p>Need urgent assistance? Reach us on WhatsApp.</p>
+        <a href="https://wa.me/84842204679" target="_blank" rel="noopener noreferrer">WhatsApp us now</a>
+      </section>
+    </main>
+
+    <footer class="success-footer">
+      <div class="success-footer__inner">
+        <a href="index.html">Logo</a>
+        <span aria-hidden="true">|</span>
+        <a href="index.html#by-time">Tours</a>
+        <span aria-hidden="true">|</span>
+        <a href="contact.html">Contact</a>
+        <span aria-hidden="true">|</span>
+        <a href="policy.html">Policy</a>
+      </div>
+    </footer>
+
+    <script src="scripts/language-switcher.js"></script>
+    <script src="scripts/booking-success.js"></script>
+  </body>
+</html>

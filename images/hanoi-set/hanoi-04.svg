@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240">
+  <rect width="320" height="240" fill="#cde7dc"/>
+  <rect y="158" width="320" height="82" fill="#90c97e"/>
+  <rect x="118" y="76" width="84" height="82" fill="#c9a66b"/>
+  <polygon points="160,38 106,78 214,78" fill="#b98e53"/>
+  <rect x="148" y="102" width="24" height="56" fill="#916844"/>
+  <text x="16" y="28" font-family="Arial" font-size="18" fill="#1d4d3f">Temple</text>
+</svg>

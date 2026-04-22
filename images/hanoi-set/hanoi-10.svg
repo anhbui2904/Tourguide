@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240">
+  <rect width="320" height="240" fill="#d5e7f0"/>
+  <rect y="166" width="320" height="74" fill="#83c66f"/>
+  <rect x="56" y="98" width="22" height="68" fill="#355e3b"/>
+  <circle cx="67" cy="84" r="20" fill="#4f8f57"/>
+  <rect x="238" y="98" width="22" height="68" fill="#355e3b"/>
+  <circle cx="249" cy="84" r="20" fill="#4f8f57"/>
+  <text x="16" y="28" font-family="Arial" font-size="18" fill="#1f4652">Park Walk</text>
+</svg>

@@ -1,0 +1,168 @@
+.time-selection {
+  padding: 2.75rem 1.25rem 1.5rem;
+  background: #fff;
+}
+
+.time-selection__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.time-selection__eyebrow {
+  margin: 0;
+  font-family: "Montserrat", system-ui, sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #1d2f50;
+}
+
+.time-selection__title {
+  margin: 0.45rem 0 1.5rem;
+  font-family: "Montserrat", system-ui, sans-serif;
+  font-size: clamp(1.4rem, 3vw, 2.05rem);
+  font-weight: 700;
+  line-height: 1.2;
+  color: #1d2f50;
+}
+
+.time-selection__grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.time-selection__card {
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+  color: inherit;
+  border-radius: 10px;
+}
+
+.time-selection__image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(12, 30, 50, 0.14);
+}
+
+.time-selection__label {
+  display: block;
+  margin-top: 0.5rem;
+  font-family: "Montserrat", system-ui, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #1d2f50;
+}
+
+.time-selection__card:hover .time-selection__image {
+  filter: brightness(1.05);
+}
+
+.time-selection__card.is-active .time-selection__image {
+  box-shadow: 0 0 0 3px #1e6fd9, 0 6px 14px rgba(12, 30, 50, 0.22);
+}
+
+.time-selection__card.is-active .time-selection__label {
+  color: #1e6fd9;
+}
+
+.time-selection__card:focus-visible {
+  outline: 2px solid #1e6fd9;
+  outline-offset: 4px;
+  border-radius: 12px;
+}
+
+.tour-list__title {
+  margin: 0;
+  font-family: "Montserrat", system-ui, sans-serif;
+  font-size: 1.25rem;
+  color: #1d2f50;
+}
+
+.tour-list__meta {
+  margin: 0.4rem 0 1rem;
+  color: #4b5f80;
+  font-size: 0.92rem;
+}
+
+.tour-list__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.8rem;
+}
+
+.tour-card {
+  padding: 0.85rem;
+  border: 1px solid #d9e0ea;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.tour-card__image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.tour-card__name {
+  margin: 0;
+  font-family: "Montserrat", system-ui, sans-serif;
+  font-size: 0.95rem;
+  color: #1d2f50;
+}
+
+.tour-card__info {
+  margin: 0.45rem 0 0;
+  color: #5f6f89;
+  font-size: 0.88rem;
+}
+
+.tour-card__link {
+  display: inline-block;
+  margin-top: 0.7rem;
+  text-decoration: none;
+  color: #1e6fd9;
+  font-weight: 700;
+  font-size: 0.86rem;
+}
+
+.tour-card__link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 980px) {
+  .time-selection__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .tour-list__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .time-selection__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .tour-list__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .time-selection__grid {
+    grid-template-columns: 1fr;
+  }
+}

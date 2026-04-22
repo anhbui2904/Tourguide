@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240">
+  <rect width="320" height="240" fill="#fde3b0"/>
+  <rect y="164" width="320" height="76" fill="#8cc96e"/>
+  <rect x="52" y="96" width="38" height="68" fill="#c06e3d"/>
+  <rect x="96" y="84" width="38" height="80" fill="#cf8248"/>
+  <rect x="140" y="101" width="38" height="63" fill="#b45f31"/>
+  <rect x="184" y="92" width="38" height="72" fill="#d18d56"/>
+  <text x="16" y="28" font-family="Arial" font-size="18" fill="#66381c">Train Street</text>
+</svg>

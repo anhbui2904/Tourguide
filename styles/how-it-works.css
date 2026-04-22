@@ -1,0 +1,119 @@
+.how-it-works {
+  padding: 2.4rem 1.25rem 2.8rem;
+  background: linear-gradient(180deg, #ffffff 0%, #f4f7fc 100%);
+}
+
+.how-it-works__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.how-it-works__title {
+  margin: 0 0 1rem;
+  font-family: "Montserrat", system-ui, sans-serif;
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: #1d2f50;
+}
+
+.how-it-works__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.15rem;
+}
+
+.how-card {
+  position: relative;
+  padding: 1rem 1rem 1.1rem;
+  border: 1px solid #d9e2f0;
+  border-radius: 16px;
+  background: #ffffff;
+  text-align: left;
+  box-shadow: 0 8px 20px rgba(14, 44, 80, 0.07);
+}
+
+.how-card__top {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.how-card__number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  font-family: "Montserrat", system-ui, sans-serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: #fff;
+  background: #1e6fd9;
+}
+
+.how-card__image {
+  width: 5rem;
+  height: 3.5rem;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(12, 30, 50, 0.18);
+}
+
+.how-card__heading {
+  margin: 0.85rem 0 0;
+  font-family: "Montserrat", system-ui, sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1d2f50;
+  line-height: 1.35;
+}
+
+.how-card__text {
+  margin: 0.45rem 0 0;
+  font-size: 0.88rem;
+  line-height: 1.45;
+  color: #5a6f8d;
+}
+
+.how-card:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 1.9rem;
+  right: -0.8rem;
+  width: 1.1rem;
+  height: 2px;
+  background: #9fb8df;
+}
+
+@media (max-width: 900px) {
+  .how-it-works__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .how-card:not(:last-child)::after {
+    display: none;
+  }
+}
+
+@media (max-width: 520px) {
+  .how-it-works {
+    padding: 1.55rem 0.85rem 1.9rem;
+  }
+
+  .how-it-works__title {
+    font-size: 1.35rem;
+  }
+
+  .how-card {
+    padding: 0.85rem 0.8rem 0.95rem;
+  }
+
+  .how-card__heading {
+    font-size: 0.95rem;
+  }
+
+  .how-card__text {
+    font-size: 0.84rem;
+  }
+}

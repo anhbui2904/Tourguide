@@ -1,0 +1,147 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Montserrat", system-ui, sans-serif;
+  background: #f5f7fb;
+  color: #1d2f50;
+  line-height: 1.55;
+}
+
+a {
+  color: #1e6fd9;
+}
+
+.policy-header {
+  background: #fff;
+  border-bottom: 1px solid #dfe5ef;
+}
+
+.policy-header__inner {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0.85rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 64px;
+}
+
+.policy-header__logo {
+  font-weight: 700;
+  text-decoration: none;
+  color: inherit;
+}
+
+.policy-header__nav {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.92rem;
+}
+
+.policy-header__nav a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.policy-header__nav a:hover {
+  text-decoration: underline;
+}
+
+.policy-main {
+  padding: 2rem 1.25rem 3rem;
+}
+
+.policy-article {
+  max-width: 720px;
+  margin: 0 auto;
+  background: #fff;
+  border: 1px solid #dfe5ef;
+  border-radius: 14px;
+  padding: 1.75rem 1.5rem 2rem;
+}
+
+.policy-article h1 {
+  margin: 0 0 0.75rem;
+  font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+}
+
+.policy-lead {
+  margin: 0 0 1.5rem;
+  color: #4d607d;
+}
+
+.policy-article section {
+  margin-bottom: 1.35rem;
+}
+
+.policy-article section:last-child {
+  margin-bottom: 0;
+}
+
+.policy-article h2 {
+  margin: 0 0 0.45rem;
+  font-size: 1.02rem;
+  font-weight: 700;
+}
+
+.policy-article p {
+  margin: 0;
+  color: #334a66;
+  font-size: 0.95rem;
+}
+
+.policy-footer {
+  background: #fff;
+  border-top: 1px solid #dfe5ef;
+}
+
+.policy-footer__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0.85rem 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.9rem;
+}
+
+.policy-footer__inner a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.policy-footer__inner a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 560px) {
+  .policy-header__inner {
+    padding: 0.75rem 0.9rem;
+    gap: 0.45rem;
+    align-items: flex-start;
+  }
+
+  .policy-header__nav {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .policy-main {
+    padding: 1.35rem 0.85rem 2rem;
+  }
+
+  .policy-article {
+    padding: 1rem 0.9rem 1.2rem;
+  }
+
+  .policy-footer__inner {
+    padding: 0.75rem 0.9rem;
+  }
+}

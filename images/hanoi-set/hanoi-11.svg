@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240">
+  <rect width="320" height="240" fill="#d7f0ff"/>
+  <rect y="168" width="320" height="72" fill="#8bcf7a"/>
+  <path d="M40 168 L95 118 L150 168 Z" fill="#6e8fa8"/>
+  <path d="M130 168 L190 102 L250 168 Z" fill="#5d7f9a"/>
+  <path d="M220 168 L268 126 L320 168 Z" fill="#7b9ab1"/>
+  <text x="16" y="28" font-family="Arial" font-size="18" fill="#204760">River View</text>
+</svg>

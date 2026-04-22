@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240">
+  <rect width="320" height="240" fill="#d6e6ff"/>
+  <rect y="170" width="320" height="70" fill="#88b9e2"/>
+  <path d="M20 170 L80 90 L140 170 Z" fill="#345f8c"/>
+  <path d="M110 170 L180 75 L250 170 Z" fill="#274d76"/>
+  <path d="M220 170 L275 110 L320 170 Z" fill="#3f709f"/>
+  <text x="16" y="28" font-family="Arial" font-size="18" fill="#17395a">Ba Vi View</text>
+</svg>

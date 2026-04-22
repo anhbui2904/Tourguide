@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240">
+  <defs><linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffd9a8"/><stop offset="1" stop-color="#ffefcf"/></linearGradient></defs>
+  <rect width="320" height="240" fill="url(#g2)"/>
+  <rect y="165" width="320" height="75" fill="#8bcf7a"/>
+  <path d="M0 170 C80 130, 140 180, 220 150 C260 136, 300 150, 320 145 L320 240 L0 240Z" fill="#65a9d2"/>
+  <text x="16" y="28" font-family="Arial" font-size="18" fill="#5a3411">West Lake</text>
+</svg>

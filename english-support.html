@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>English Support | Tourguide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Montserrat", system-ui, sans-serif;
+        background: #f5f7fb;
+        color: #1d2f50;
+      }
+
+      a {
+        color: inherit;
+      }
+
+      .page-header,
+      .page-footer {
+        background: #fff;
+        border: 1px solid #dfe5ef;
+        border-left: 0;
+        border-right: 0;
+      }
+
+      .page-header__inner,
+      .page-footer__inner,
+      .page-main {
+        width: min(940px, 100% - 2.5rem);
+        margin: 0 auto;
+      }
+
+      .page-header__inner,
+      .page-footer__inner {
+        min-height: 64px;
+        display: flex;
+        align-items: center;
+        gap: 0.55rem;
+        flex-wrap: wrap;
+      }
+
+      .page-main {
+        padding: 1.8rem 0 2.2rem;
+      }
+
+      .card {
+        background: #fff;
+        border: 1px solid #dfe5ef;
+        border-radius: 14px;
+        padding: 1.2rem;
+      }
+
+      .card h1 {
+        margin: 0 0 0.5rem;
+        font-size: clamp(1.35rem, 2.8vw, 1.9rem);
+      }
+
+      .card p {
+        margin: 0;
+        color: #4d607d;
+        line-height: 1.55;
+      }
+
+      .support-list {
+        margin: 0.9rem 0 0;
+        padding-left: 1.15rem;
+        color: #334a66;
+      }
+
+      .support-list li + li {
+        margin-top: 0.35rem;
+      }
+
+      .support-actions {
+        margin-top: 1rem;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.55rem;
+      }
+
+      .support-actions a {
+        text-decoration: none;
+        border-radius: 999px;
+        padding: 0.48rem 0.9rem;
+        border: 1px solid #cfd9e8;
+        background: #f8faff;
+        font-size: 0.9rem;
+      }
+
+      .support-actions a:last-child {
+        background: #25d366;
+        color: #fff;
+        border-color: #1ebe57;
+      }
+
+      @media (max-width: 560px) {
+        .page-header__inner,
+        .page-footer__inner,
+        .page-main {
+          width: min(940px, 100% - 1.5rem);
+        }
+
+        .support-actions a {
+          width: 100%;
+          text-align: center;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="page-header">
+      <div class="page-header__inner">
+        <a href="index.html">Logo</a>
+        <span aria-hidden="true">|</span>
+        <a href="booking.html">Back to booking</a>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <section class="card">
+        <h1>English Support</h1>
+        <p>Our team can assist you in English before and after booking.</p>
+        <ul class="support-list">
+          <li>Tour recommendation based on your free time</li>
+          <li>Pickup and return planning</li>
+          <li>Fast confirmation and booking updates</li>
+          <li>Support via WhatsApp or email</li>
+        </ul>
+        <div class="support-actions">
+          <a href="contact.html">Contact form</a>
+          <a href="https://wa.me/84842204679" target="_blank" rel="noopener noreferrer">WhatsApp support</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      <div class="page-footer__inner">
+        <a href="index.html">Logo</a>
+        <span aria-hidden="true">|</span>
+        <a href="index.html#by-time">Tours</a>
+        <span aria-hidden="true">|</span>
+        <a href="contact.html">Contact</a>
+        <span aria-hidden="true">|</span>
+        <a href="policy.html">Policy</a>
+      </div>
+    </footer>
+    <script src="scripts/language-switcher.js"></script>
+  </body>
+</html>

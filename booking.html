@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book This Tour | Tourguide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/booking.css" />
+  </head>
+  <body>
+    <header class="booking-header">
+      <div class="booking-header__inner">
+        <a class="booking-header__logo" href="index.html">Logo</a>
+        <nav class="booking-header__nav" aria-label="Booking navigation">
+          <a href="tour-detail.html" id="back-to-tour-link">Back to tour</a>
+          <span aria-hidden="true">|</span>
+          <a href="contact.html">Contact</a>
+          <span aria-hidden="true">|</span>
+          <a href="https://wa.me/84842204679" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="booking-page">
+      <section class="booking-title">
+        <h1>Book this tour</h1>
+        <p>Complete your booking request in a few steps.</p>
+      </section>
+
+      <section class="booking-main" aria-label="Booking content">
+        <article class="booking-card booking-card--summary" id="tour-summary-root"></article>
+
+        <article class="booking-card booking-card--form" id="booking-form-section">
+          <h2>Booking form</h2>
+          <form class="booking-form" id="booking-form">
+            <label>
+              Full name
+              <input type="text" name="fullName" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" required />
+            </label>
+            <label>
+              WhatsApp / Phone
+              <input type="text" name="phone" required />
+            </label>
+            <label>
+              Tour date
+              <input type="date" name="tourDate" required />
+            </label>
+            <label>
+              Number of guests
+              <input type="number" name="guests" min="1" value="1" required />
+            </label>
+            <label>
+              Pickup location
+              <input type="text" name="pickupLocation" id="pickup-location" required />
+            </label>
+            <label>
+              Special request / Notes
+              <textarea name="notes" rows="4"></textarea>
+            </label>
+            <button type="submit">Send booking request</button>
+          </form>
+          <p class="booking-form__hint">We will contact you to confirm availability and final details.</p>
+        </article>
+      </section>
+
+      <section class="booking-strip" aria-label="Support highlights">
+        <a href="#booking-policy-note">Fast confirmation</a>
+        <span aria-hidden="true">|</span>
+        <a href="#pickup-location">Hotel pickup</a>
+        <span aria-hidden="true">|</span>
+        <a href="contact.html#english-support">English support</a>
+        <span aria-hidden="true">|</span>
+        <a href="#booking-form-section">Easy booking</a>
+      </section>
+
+      <section class="booking-policy" id="booking-policy-note" aria-label="Booking policy note">
+        <h2>Before you submit</h2>
+        <ul>
+          <li>Free cancellation available</li>
+          <li>Pickup details confirmed after booking</li>
+          <li>We will contact you by WhatsApp or email</li>
+        </ul>
+      </section>
+
+      <section class="booking-help" aria-label="Need support">
+        <h2>Need help before booking?</h2>
+        <div class="booking-help__actions">
+          <a href="contact.html">Contact us</a>
+          <a href="https://wa.me/84842204679" target="_blank" rel="noopener noreferrer">WhatsApp us</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="booking-footer">
+      <div class="booking-footer__inner">
+        <a href="index.html">Logo</a>
+        <span aria-hidden="true">|</span>
+        <a href="index.html#by-time">Tours</a>
+        <span aria-hidden="true">|</span>
+        <a href="contact.html">Contact</a>
+        <span aria-hidden="true">|</span>
+        <a href="policy.html">Policy</a>
+      </div>
+    </footer>
+
+    <script src="scripts/language-switcher.js"></script>
+    <script src="scripts/tours-data.js"></script>
+    <script src="scripts/booking.js"></script>
+  </body>
+</html>
