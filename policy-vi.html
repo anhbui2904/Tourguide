@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Chính sách Tourguide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/policy.css" />
+<script>
+  try { localStorage.setItem("tourguide-language", "vi"); } catch (_) {}
+  window.TOURGUIDE_LANG = "vi";
+</script>
+    <link rel="stylesheet" href="styles/quick-contact.css" />
+</head>
+<body>
+<header class="tg-header">
+  <div class="tg-header__inner">
+    <a class="tg-logo" href="index-vi.html">
+      <span class="tg-logo__mark" aria-hidden="true">
+        <img src="images/logo.svg" alt="Tourguide" />
+      </span>
+      <span>Tourguide</span>
+    </a>
+    <nav class="tg-nav" aria-label="Điều hướng chính">
+      <a href="index-vi.html">Trang chủ</a>
+      <a href="tours-vi.html">Tour trong nước</a>
+      <a href="tours-vi.html">Tour quốc tế</a>
+      <a href="#">Ưu đãi</a>
+      <a href="#">Về chúng tôi</a>
+      <a href="contact-vi.html">Liên hệ</a>
+    </nav>
+    <div class="tg-header__actions">
+      <a href="#" class="tg-login">Đăng nhập</a>
+      <div class="tg-lang-wrap">
+        <button class="tg-lang" id="lang-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Ngôn ngữ">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M3 12h18"/>
+            <path d="M12 3a14 14 0 0 1 0 18"/>
+            <path d="M12 3a14 14 0 0 0 0 18"/>
+          </svg>
+        </button>
+        <div class="tg-lang__menu" id="lang-menu" role="menu">
+          <button type="button" data-lang="vi" class="is-active">Tiếng Việt</button>
+          <button type="button" data-lang="en">English</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="policy-page">
+  <div class="policy-tabs" role="tablist">
+    <button class="policy-tab is-active" data-tab="summary" role="tab" aria-selected="true">Chính sách Tourguide</button>
+    <button class="policy-tab" data-tab="terms" role="tab" aria-selected="false">Điều khoản và điều kiện</button>
+  </div>
+
+  <!-- TAB 1 -->
+  <section class="policy-panel is-active" id="panel-summary" role="tabpanel">
+    <div class="policy-hero">
+      <div class="policy-hero__text">
+        <h1>Chính sách Tourguide</h1>
+        <p class="policy-hero__subtitle">Bản tóm tắt, dễ đọc cho khách hàng</p>
+        <p class="policy-hero__desc">Chúng tôi xây dựng chính sách minh bạch, rõ ràng để bạn yên tâm trong mọi hành trình.</p>
+        <a class="policy-hero__cta" href="tours-vi.html">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.5 8.5 8 10 4.5-1.5 8-5 8-10V6l-8-4Z"/></svg>
+          Du lịch an tâm cùng Tourguide
+        </a>
+      </div>
+      <div class="policy-hero__image">
+        <img src="images/hero-bg.png" alt="Du lịch Tourguide" />
+      </div>
+    </div>
+
+    <div class="policy-accordion">
+      <details class="policy-item" open>
+        <summary class="policy-item__summary">
+          <span class="policy-item__icon">
+            <img src="images/Dttt.png" alt="" />
+          </span>
+          <span class="policy-item__label">
+            <span class="policy-item__title">Đặt chỗ và thanh toán</span>
+            <span class="policy-item__subtitle">Hướng dẫn cách đặt chỗ, hình thức thanh toán, thời điểm thanh toán và xác nhận dịch vụ.</span>
+          </span>
+          <svg class="policy-item__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="policy-item__body">
+          Bạn có thể đặt tour trực tiếp trên website, qua WhatsApp hoặc email. Tourguide sẽ gửi xác nhận kèm thông tin thanh toán. Đặt chỗ chính thức được giữ sau khi khách hàng thanh toán đặt cọc hoặc toàn bộ theo hướng dẫn.
+        </div>
+      </details>
+
+      <details class="policy-item">
+        <summary class="policy-item__summary">
+          <span class="policy-item__icon">
+            <img src="images/Htht.png" alt="" />
+          </span>
+          <span class="policy-item__label">
+            <span class="policy-item__title">Hủy tour và hoàn tiền</span>
+            <span class="policy-item__subtitle">Quy định về hủy tour và mức hoàn tiền theo thời gian hủy.</span>
+          </span>
+          <svg class="policy-item__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="policy-item__body">
+          Hủy trước 72 giờ: hoàn 100%. Hủy trước 48 giờ: hoàn 70%. Hủy trong vòng 24 giờ trước giờ khởi hành hoặc không xuất hiện: không hoàn. Các khoản phí dịch vụ bên thứ ba không hoàn.
+        </div>
+      </details>
+
+      <details class="policy-item">
+        <summary class="policy-item__summary">
+          <span class="policy-item__icon">
+            <img src="images/Dn.png" alt="" />
+          </span>
+          <span class="policy-item__label">
+            <span class="policy-item__title">Đổi ngày / thay đổi lịch trình</span>
+            <span class="policy-item__subtitle">Điều kiện và phí áp dụng khi đổi ngày hoặc thay đổi lịch trình.</span>
+          </span>
+          <svg class="policy-item__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="policy-item__body">
+          Miễn phí đổi ngày một lần nếu báo trước 48 giờ và còn chỗ trống. Thay đổi điểm đến hoặc rút gọn lịch trình có thể phát sinh phí chênh lệch theo chi phí thực tế.
+        </div>
+      </details>
+
+      <details class="policy-item policy-item--weather" open>
+        <summary class="policy-item__summary">
+          <span class="policy-item__icon">
+            <img src="images/Cstt.png" alt="" />
+          </span>
+          <span class="policy-item__label">
+            <span class="policy-item__title">Chính sách thời tiết</span>
+            <span class="policy-item__subtitle">Chúng tôi chia thời tiết để đảm bảo an toàn và trải nghiệm tốt nhất của bạn.</span>
+          </span>
+          <svg class="policy-item__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="policy-item__body">
+          <div class="policy-weather-levels">
+            <details class="policy-level policy-level--safe">
+              <summary class="policy-level__head">
+                <span class="policy-level__icon">
+                  <img src="images/muanhe.png" alt="" />
+                </span>
+                <div class="policy-level__title"><span class="policy-level__label">Mức 1:</span><br />Mưa nhẹ → tour vẫn chạy</div>
+              </summary>
+              <div class="policy-level__text">Tourguide chuẩn bị ô, áo mưa; lịch trình giữ nguyên.</div>
+            </details>
+            <details class="policy-level">
+              <summary class="policy-level__head">
+                <span class="policy-level__icon">
+                  <img src="images/muait.png" alt="" />
+                </span>
+                <div class="policy-level__title">Mức 2:<br />Mưa vừa/mưa to → đổi lịch trình</div>
+              </summary>
+              <div class="policy-level__text">Ưu tiên điểm trong nhà, đổi thời gian hoặc hành trình phù hợp.</div>
+            </details>
+            <details class="policy-level">
+              <summary class="policy-level__head">
+                <span class="policy-level__icon">
+                  <img src="images/muacucto.png" alt="" />
+                </span>
+                <div class="policy-level__title">Mức 3:<br />Mưa lớn nguy hiểm → hoãn/hủy tour</div>
+              </summary>
+              <div class="policy-level__text">Hoàn 100% hoặc dời sang ngày khác theo nguyện vọng của khách.</div>
+            </details>
+          </div>
+        </div>
+      </details>
+
+      <details class="policy-item">
+        <summary class="policy-item__summary">
+          <span class="policy-item__icon">
+            <img src="images/dvks.png" alt="" />
+          </span>
+          <span class="policy-item__label">
+            <span class="policy-item__title">Dịch vụ khách sạn và bên thứ ba</span>
+            <span class="policy-item__subtitle">Các dịch vụ do đối tác cung cấp và phạm vi trách nhiệm liên quan.</span>
+          </span>
+          <svg class="policy-item__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="policy-item__body">
+          Với dịch vụ đặt phòng, vé máy bay, xe đưa đón... Tourguide hỗ trợ và giám sát, tuy nhiên trách nhiệm cuối cùng thuộc về đơn vị cung cấp dịch vụ theo điều khoản của họ.
+        </div>
+      </details>
+
+      <details class="policy-item">
+        <summary class="policy-item__summary">
+          <span class="policy-item__icon">
+            <img src="images/lhht.png" alt="" />
+          </span>
+          <span class="policy-item__label">
+            <span class="policy-item__title">Liên hệ hỗ trợ</span>
+            <span class="policy-item__subtitle">Chúng tôi luôn sẵn sàng hỗ trợ bạn trước, trong và sau chuyến đi.</span>
+          </span>
+          <svg class="policy-item__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="policy-item__body">
+          Hotline/WhatsApp: +84 842 204 679. Email: hello@tourguide.vn. Thời gian phản hồi trung bình dưới 30 phút trong giờ hành chính.
+        </div>
+      </details>
+    </div>
+
+    <div class="policy-trust">
+      <div class="policy-trust__item">
+        <span class="policy-trust__icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+        </span>
+        <div class="policy-trust__text">
+          <span class="policy-trust__title">Minh bạch</span>
+          <span class="policy-trust__sub">Chính sách rõ ràng</span>
+        </div>
+      </div>
+      <div class="policy-trust__item">
+        <span class="policy-trust__icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.5 8.5 8 10 4.5-1.5 8-5 8-10V6l-8-4Z"/></svg>
+        </span>
+        <div class="policy-trust__text">
+          <span class="policy-trust__title">An tâm</span>
+          <span class="policy-trust__sub">Hỗ trợ tận tình 24/7</span>
+        </div>
+      </div>
+      <div class="policy-trust__item">
+        <span class="policy-trust__icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10v12H3V10zM21 10l-2 10h-9l1-7 4-7h2l1 4h3z"/></svg>
+        </span>
+        <div class="policy-trust__text">
+          <span class="policy-trust__title">Linh hoạt</span>
+          <span class="policy-trust__sub">Dễ dàng thay đổi</span>
+        </div>
+      </div>
+      <div class="policy-trust__item">
+        <span class="policy-trust__icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+        </span>
+        <div class="policy-trust__text">
+          <span class="policy-trust__title">An toàn</span>
+          <span class="policy-trust__sub">Ưu tiên sự an toàn</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 2 -->
+  <section class="policy-panel" id="panel-terms" role="tabpanel" hidden>
+    <div class="policy-detail">
+      <aside class="policy-toc">
+        <h2 class="policy-toc__title">Mục lục</h2>
+        <ol class="policy-toc__list">
+          <li><a href="#t-1" class="is-active">1. Phạm vi áp dụng</a></li>
+          <li><a href="#t-2">2. Xác nhận đặt chỗ</a></li>
+          <li><a href="#t-3">3. Hủy tour, đổi ngày và hoàn tiền</a></li>
+          <li><a href="#t-4">4. Điều chỉnh lịch trình và thời tiết</a></li>
+          <li><a href="#t-5">5. Trách nhiệm của khách hàng</a></li>
+          <li><a href="#t-6">6. Dịch vụ của bên thứ ba</a></li>
+          <li><a href="#t-7">7. Giới hạn trách nhiệm</a></li>
+          <li><a href="#t-8">8. Bất khả kháng</a></li>
+          <li><a href="#t-9">9. Quyền riêng tư</a></li>
+          <li><a href="#t-10">10. Điều khoản chung</a></li>
+        </ol>
+        <div class="policy-toc__updated">
+          <span>Cập nhật lần cuối</span>
+          <strong>15/05/2024</strong>
+        </div>
+      </aside>
+
+      <article class="policy-terms">
+        <p class="policy-terms__intro">Điều khoản và điều kiện này áp dụng cho tất cả các sản phẩm, dịch vụ du lịch do Tourguide cung cấp hoặc phân phối qua website, ứng dụng di động, email, điện thoại và các kênh khác.</p>
+
+        <section id="t-1">
+          <h2>1. Phạm vi áp dụng</h2>
+          <p>Điều khoản và điều kiện này áp dụng cho tất cả các sản phẩm, dịch vụ du lịch do Tourguide cung cấp hoặc phân phối qua website, ứng dụng di động, email, điện thoại và các kênh khác.</p>
+        </section>
+
+        <section id="t-2">
+          <h2>2. Xác nhận đặt chỗ</h2>
+          <p>Đặt chỗ được xác nhận khi Tourguide gửi xác nhận bằng email hoặc tin nhắn kèm mã đặt chỗ. Khách hàng có trách nhiệm kiểm tra và cung cấp thông tin chính xác. Tourguide có quyền từ chối hoặc hủy đặt chỗ nếu thông tin không hợp lệ.</p>
+        </section>
+
+        <section id="t-3">
+          <h2>3. Hủy tour, đổi ngày và hoàn tiền</h2>
+          <p>Việc hủy tour, đổi ngày và hoàn tiền sẽ áp dụng theo chính sách cụ thể của từng sản phẩm và thời điểm hủy. Các khoản phí hủy có thể được khấu trừ theo tỷ lệ phần trăm trên tổng giá trị tour tùy theo thời gian báo trước.</p>
+        </section>
+
+        <section id="t-4">
+          <h2>4. Điều chỉnh lịch trình và thời tiết</h2>
+          <p>Tourguide có quyền điều chỉnh lịch trình, thay đổi điểm tham quan hoặc phương tiện vận chuyển khi cần thiết để đảm bảo an toàn và chất lượng dịch vụ. Trong trường hợp thời tiết xấu hoặc không đảm bảo an toàn, Tourguide sẽ áp dụng chính sách thời tiết đã công bố để đổi lịch trình hoặc hoàn/hủy tour.</p>
+        </section>
+
+        <section id="t-5">
+          <h2>5. Trách nhiệm của khách hàng</h2>
+          <p>Khách hàng có trách nhiệm cung cấp thông tin đúng, tuân thủ lịch trình, quy định về an toàn và pháp luật tại điểm đến, tự bảo quản tài sản cá nhân và giấy tờ tùy thân trong suốt chuyến đi.</p>
+        </section>
+
+        <section id="t-6">
+          <h2>6. Dịch vụ của bên thứ ba</h2>
+          <p>Tourguide có thể sử dụng dịch vụ của các nhà cung cấp bên thứ ba (khách sạn, hãng hàng không, vận chuyển, điểm tham quan…). Tourguide không chịu trách nhiệm về chất lượng dịch vụ hoặc thiệt hại phát sinh từ các dịch vụ này.</p>
+        </section>
+
+        <section id="t-7">
+          <h2>7. Giới hạn trách nhiệm</h2>
+          <p>Tourguide không chịu trách nhiệm cho các thiệt hại gián tiếp, mất mát cơ hội, tổn thất tinh thần hoặc chi phí phát sinh ngoài phạm vi dịch vụ đã cam kết, trừ khi được yêu cầu bởi pháp luật.</p>
+        </section>
+
+        <section id="t-8">
+          <h2>8. Bất khả kháng</h2>
+          <p>Tourguide không chịu trách nhiệm trong trường hợp xảy ra sự kiện bất khả kháng như thiên tai, dịch bệnh, chiến tranh, đình công, khủng bố hoặc các quyết định của cơ quan nhà nước có thẩm quyền làm gián đoạn hoặc hủy dịch vụ.</p>
+        </section>
+
+        <section id="t-9">
+          <h2>9. Quyền riêng tư</h2>
+          <p>Chúng tôi cam kết bảo mật thông tin cá nhân của khách hàng theo chính sách quyền riêng tư, chỉ chia sẻ cho bên thứ ba khi cần thiết để cung cấp dịch vụ hoặc khi pháp luật yêu cầu.</p>
+        </section>
+
+        <section id="t-10">
+          <h2>10. Điều khoản chung</h2>
+          <p>Điều khoản và điều kiện có hiệu lực kể từ lúc xuất bản. Việc tiếp tục sử dụng dịch vụ đồng nghĩa với việc khách hàng chấp nhận các điều khoản đã được cập nhật. Mọi tranh chấp sẽ được giải quyết theo pháp luật Việt Nam.</p>
+        </section>
+      </article>
+    </div>
+
+    <label class="policy-agreement">
+      <input type="checkbox" />
+      Tôi đã đọc và đồng ý với Chính sách Tourguide và Điều khoản và điều kiện
+    </label>
+  </section>
+</main>
+<script>
+  (() => {
+    const tabs = document.querySelectorAll(".policy-tab");
+    const panels = document.querySelectorAll(".policy-panel");
+    const switchTab = (name) => {
+      tabs.forEach((t) => {
+        const active = t.dataset.tab === name;
+        t.classList.toggle("is-active", active);
+        t.setAttribute("aria-selected", active ? "true" : "false");
+      });
+      panels.forEach((p) => {
+        const active = p.id === `panel-${name}`;
+        p.classList.toggle("is-active", active);
+        if (active) p.removeAttribute("hidden");
+        else p.setAttribute("hidden", "");
+      });
+      try {
+        const url = new URL(window.location.href);
+        url.searchParams.set("tab", name);
+        history.replaceState(null, "", url);
+      } catch (_) {}
+    };
+    tabs.forEach((t) => t.addEventListener("click", () => switchTab(t.dataset.tab)));
+
+    const params = new URLSearchParams(window.location.search);
+    const initial = params.get("tab");
+    if (initial === "terms") switchTab("terms");
+
+    const tocLinks = document.querySelectorAll(".policy-toc__list a");
+    tocLinks.forEach((a) => {
+      a.addEventListener("click", () => {
+        tocLinks.forEach((x) => x.classList.remove("is-active"));
+        a.classList.add("is-active");
+      });
+    });
+
+    const langBtn = document.getElementById("lang-btn");
+    const langMenu = document.getElementById("lang-menu");
+    if (langBtn && langMenu) {
+      langBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const open = langMenu.classList.toggle("is-open");
+        langBtn.setAttribute("aria-expanded", open ? "true" : "false");
+      });
+      document.addEventListener("click", (e) => {
+        if (!langMenu.contains(e.target) && e.target !== langBtn) {
+          langMenu.classList.remove("is-open");
+          langBtn.setAttribute("aria-expanded", "false");
+        }
+      });
+      langMenu.querySelectorAll("button[data-lang]").forEach((b) => {
+        b.addEventListener("click", () => {
+          const lang = b.dataset.lang;
+          try { localStorage.setItem("tourguide-language", lang); } catch (_) {}
+          const target = lang === "en" ? "policy-en.html" : "policy-vi.html";
+          const tab = document.querySelector(".policy-tab.is-active");
+          const suffix = tab && tab.dataset.tab === "terms" ? "?tab=terms" : "";
+          window.location.href = target + suffix;
+        });
+      });
+    }
+  })();
+</script>
+    <a class="quick-viber-contact" href="viber://chat?number=%2B842204679" aria-label="Quick contact via Viber at +842204679">
+      <span>Viber</span>
+      <span class="quick-viber-contact__number">+842204679</span>
+    </a>
+</body>
+</html>

@@ -30,18 +30,28 @@
 
   const path = window.location.pathname.toLowerCase();
 
-  if (path.endsWith("/index.html") || path.endsWith("/tourguide/") || path.endsWith("/tourguide/index.html")) {
+  // Save language to localStorage when detected from URL so subsequent pages inherit it
+  if (langFromUrl && supported.has(langFromUrl)) {
+    try { window.localStorage.setItem(STORAGE_KEY, langFromUrl); } catch (_) {}
+  }
+
+  const isPage = (base) =>
+    path.endsWith("/" + base + ".html") ||
+    path.endsWith("/" + base + "-vi.html") ||
+    path.endsWith("/" + base + "-en.html");
+
+  if (isPage("index") || path.endsWith("/tourguide/") || path.endsWith("/tourguide/index-vi.html")) {
     setMany([
-      [".site-header__nav a[href='tours.html']", "Tours", "Tour"],
+      [".site-header__nav a:first-child", "Tours", "Tour"],
       [".site-header__nav a[href='#by-time']", "By Time", "Theo thời gian"],
       [".site-header__nav a[href*='inquiryType=Private']", "Private Tours", "Tour riêng"],
-      [".site-header__nav a[href='contact.html']", "Contact", "Liên hệ"],
-      ["#hero-title", "Short tours for business travelers in Hanoi", "Tour ngắn cho khách công tác tại Hà Nội"],
-      [".hero__sub", "Explore Hanoi after work, between meetings, or before your flight. Pickup available. Back on time.", "Khám phá Hà Nội sau giờ làm, giữa các cuộc họp hoặc trước chuyến bay. Có đón tại khách sạn. Về đúng giờ."],
+      [".site-header__nav a:last-child", "Contact", "Liên hệ"],
+      ["#hero-title", "Short tours for business travelers in Hanoi", "Hà Nội: Nghỉ ngơi linh hoạt, khám phá chiều sâu."],
+      [".hero__sub", "Explore Hanoi after work, between meetings, or before your flight. Pickup available. Back on time.", "Khám phá Hà Nội giữa những bộn bề. Chúng tôi lo không gian, bạn chỉ việc tận hưởng."],
       [".hero__btn--primary", "Browse tours", "Xem tour"],
       [".hero__btn--secondary", "Contact", "Liên hệ"],
       [".time-selection__eyebrow", "TIME-BASED SELECTION", "CHỌN THEO THỜI GIAN"],
-      ["#time-selection-title", "Choose by your free time", "Chọn theo thời gian rảnh"],
+      ["#time-selection-title", "Choose by your free time", "Hãy lựa chọn theo thời gian của bạn"],
       [".time-selection__label:nth-of-type(1)", "Tonight", "Tối nay"],
       [".tour-list__title", "Suggested tours", "Tour gợi ý"],
       ["#tour-filter-status", "Choose a time slot to see matching suggested tours.", "Chọn một khung giờ để xem tour phù hợp."],
@@ -50,7 +60,19 @@
       [".final-cta__eyebrow", "FINAL CTA", "LỜI KÊU GỌI CUỐI"],
       ["#final-cta-title", "Only free tonight? Find a tour that fits your schedule.", "Chỉ rảnh tối nay? Tìm tour phù hợp lịch của bạn."],
       [".final-cta__btn--primary", "Browse tours", "Xem tour"],
-      [".final-cta__btn--secondary", "Contact", "Liên hệ"]
+      [".final-cta__btn--secondary", "Contact", "Liên hệ"],
+      [".site-footer__col:nth-of-type(1) h4", "Tours", "Tour"],
+      [".site-footer__col:nth-of-type(1) a:nth-of-type(1)", "Browse tours", "Khám phá Hà Nội theo nhịp sống"],
+      [".site-footer__col:nth-of-type(1) a:nth-of-type(2)", "By time", "Khung giờ riêng của bạn"],
+      [".site-footer__col:nth-of-type(1) a:nth-of-type(3)", "Private tours", "Liên hệ"],
+      [".site-footer__col:nth-of-type(2) h4", "Support", "Hỗ trợ"],
+      [".site-footer__col:nth-of-type(2) a:nth-of-type(1)", "Contact", "Liên hệ"],
+      [".site-footer__col:nth-of-type(2) a:nth-of-type(2)", "FAQ", "Câu hỏi thường gặp"],
+      [".site-footer__col:nth-of-type(2) a:nth-of-type(3)", "Policy", "Chính sách"],
+      [".site-footer__col:nth-of-type(3) h4", "For partners", "Dành cho đối tác"],
+      [".site-footer__col:nth-of-type(3) a:nth-of-type(1)", "About", "Giới thiệu"],
+      [".site-footer__col:nth-of-type(3) a:nth-of-type(2)", "Partner with us", "Hợp tác cùng chúng tôi"],
+      [".site-footer__col:nth-of-type(4) h4", "Quick contact", "Liên hệ nhanh"]
     ]);
     const timeLabels = document.querySelectorAll(".time-selection__label");
     const labelMap = ["Tonight", "2-3 hours", "Half day", "1 day", "Weekend"];
@@ -58,12 +80,37 @@
     timeLabels.forEach((el, i) => {
       if (i < labelMap.length) el.textContent = t(labelMap[i], viMap[i]);
     });
+    // Why choose us card labels
+    const whyLabels = document.querySelectorAll(".why-card__label");
+    const whyEn = ["Hotel pickup", "Easy booking", "Back on time", "English support"];
+    const whyVi = ["Đón tại khách sạn", "Đặt tour dễ dàng", "Về đúng giờ", "Hỗ trợ tiếng Anh"];
+    whyLabels.forEach((el, i) => {
+      if (i < whyEn.length) el.textContent = t(whyEn[i], whyVi[i]);
+    });
+
+    // How it works card headings and texts
+    const howCards = document.querySelectorAll(".how-card");
+    const howHeadingsEn = ["Choose your free time", "Pick a tour", "Get picked up and enjoy"];
+    const howHeadingsVi = ["Chọn lúc bạn rảnh", "Chọn hành trình hợp gu", "Lên xe và thảnh thơi"];
+    const howTextsEn = [
+      "Pick Tonight, 2-3 hours, Half day, 1 day, or Weekend.",
+      "Select an itinerary that matches your schedule and mood.",
+      "Meet your guide at hotel pickup and explore stress-free."
+    ];
+    const howTextsVi = [
+      "Dù chỉ rảnh một buổi tối hay trọn cuối tuần, luôn có hành trình vừa vặn với quỹ thời gian của bạn.",
+      "Từ nét cổ kính, ẩm thực đến những khoảng lặng rất Hà Nội, chọn trải nghiệm khiến bạn thật sự muốn đi.",
+      "Chúng tôi sắp xếp điểm đón thuận tiện để bạn chỉ việc bắt đầu hành trình một cách nhẹ nhàng."
+    ];
+    howCards.forEach((card, i) => {
+      const heading = card.querySelector(".how-card__heading");
+      const text = card.querySelector(".how-card__text");
+      if (heading && i < howHeadingsEn.length) heading.textContent = t(howHeadingsEn[i], howHeadingsVi[i]);
+      if (text && i < howTextsEn.length) text.textContent = t(howTextsEn[i], howTextsVi[i]);
+    });
+  } else if (isPage("tours")) {
     setMany([
-      [".why-card__label:nth-of-type(1)", "Hotel pickup", "Đón tại khách sạn"]
-    ]);
-  } else if (path.endsWith("/tours.html")) {
-    setMany([
-      [".tours-header__nav a[href='index.html']", "Home", "Trang chủ"],
+      [".tours-header__nav a:first-child", "Home", "Trang chủ"],
       [".tours-header__nav a[href='contact.html']", "Contact", "Liên hệ"],
       [".tours-hero h1", "Browse tours in Hanoi", "Khám phá tour tại Hà Nội"],
       [".tours-hero p", "Short tours and day trips for business travelers", "Tour ngắn và tour trong ngày cho khách công tác"],
@@ -79,7 +126,7 @@
       [".tours-help__actions a:first-child", "Contact us", "Liên hệ"],
       [".tours-help__actions a:last-child", "WhatsApp us", "Nhắn WhatsApp"]
     ]);
-  } else if (path.endsWith("/booking.html")) {
+  } else if (isPage("booking")) {
     setMany([
       ["#back-to-tour-link", "Back to tour", "Quay lại tour"],
       [".booking-header__nav a[href='contact.html']", "Contact", "Liên hệ"],
@@ -98,14 +145,14 @@
       [".booking-policy li:nth-of-type(3)", "We will contact you by WhatsApp or email", "Chúng tôi sẽ liên hệ qua WhatsApp hoặc email"],
       [".booking-help h2", "Need help before booking?", "Cần hỗ trợ trước khi đặt?"]
     ]);
-  } else if (path.endsWith("/booking-success.html")) {
+  } else if (isPage("booking-success")) {
     setMany([
-      [".success-header__nav a[href='index.html']", "Home", "Trang chủ"],
+      [".success-header__nav a:first-child", "Home", "Trang chủ"],
       [".success-header__nav a[href='contact.html']", "Contact", "Liên hệ"],
       [".success-hero h1", "Booking request received", "Đã nhận yêu cầu đặt tour"],
       [".success-hero p:nth-of-type(1)", "Thank you. We have received your request for this tour.", "Cảm ơn bạn. Chúng tôi đã nhận yêu cầu đặt tour."],
       [".success-hero p:nth-of-type(2)", "We will contact you shortly by WhatsApp or email.", "Chúng tôi sẽ liên hệ sớm qua WhatsApp hoặc email."],
-      [".success-hero__actions a[href='index.html']", "Back to Home", "Về trang chủ"],
+      [".success-hero__actions a:first-child", "Back to Home", "Về trang chủ"],
       [".success-hero__actions a[href='contact.html']", "Contact us", "Liên hệ"],
       ["#summary-title", "Booking Summary", "Tóm tắt đặt tour"],
       ["#next-steps-title", "What Happens Next", "Các bước tiếp theo"],
@@ -114,12 +161,10 @@
       [".success-steps li:nth-of-type(3)", "We contact you with final details", "Chúng tôi liên hệ với thông tin cuối cùng"],
       [".success-help h2", "Need help now?", "Cần hỗ trợ ngay?"]
     ]);
-  } else if (path.endsWith("/contact.html")) {
+  } else if (isPage("contact")) {
     setMany([
-      [".contact-header__nav a[href='index.html']", "Back to Home", "Về trang chủ"],
-      [".contact-hero__eyebrow", "CONTACT US", "LIÊN HỆ"],
+      [".contact-header__nav a:first-child", "Back to Home", "Về trang chủ"],
       [".contact-hero h1", "Need help choosing a short tour in Hanoi?", "Cần hỗ trợ chọn tour ngắn tại Hà Nội?"],
-      [".contact-hero p", "We help business travelers with:", "Chúng tôi hỗ trợ khách công tác với:"],
       [".contact-hero ul li:nth-of-type(1)", "evening tours", "tour buổi tối"],
       [".contact-hero ul li:nth-of-type(2)", "private tours", "tour riêng"],
       [".contact-hero ul li:nth-of-type(3)", "hotel pickup", "đón tại khách sạn"],
@@ -128,12 +173,12 @@
       [".contact-hero__actions a.btn--whatsapp", "Chat on WhatsApp", "Nhắn WhatsApp"],
       [".contact-hero__actions a.btn--secondary", "Send an inquiry", "Gửi yêu cầu"],
       ["#english-support .contact-hero__eyebrow", "ENGLISH SUPPORT", "HỖ TRỢ TIẾNG ANH"],
-      ["#english-support h2", "Support in English for your booking", "Hỗ trợ tiếng Anh cho đặt tour"],
-      ["#english-support p", "Our team can assist you quickly before and after booking.", "Đội ngũ có thể hỗ trợ nhanh trước và sau khi đặt tour."],
-      ["#english-support ul li:nth-of-type(1)", "Tour recommendation by your free time", "Gợi ý tour theo khung thời gian rảnh"],
-      ["#english-support ul li:nth-of-type(2)", "Pickup and return planning", "Lên kế hoạch điểm đón và điểm trả"],
-      ["#english-support ul li:nth-of-type(3)", "Fast confirmation updates", "Cập nhật xác nhận nhanh"],
-      ["#english-support ul li:nth-of-type(4)", "Support via WhatsApp or email", "Hỗ trợ qua WhatsApp hoặc email"],
+      ["#english-support h2", "Support in English for your booking", "Đồng hành cùng bạn trong mọi hành trình:"],
+      ["#english-support p", "Our team can assist you quickly before and after booking.", "Đội ngũ tư vấn thông thạo ngoại ngữ, hỗ trợ nhanh chóng 24/7."],
+      ["#english-support ul li:nth-of-type(1)", "Tour recommendation by your free time", "Thiết kế lịch trình linh hoạt theo quỹ thời gian rảnh."],
+      ["#english-support ul li:nth-of-type(2)", "Pickup and return planning", "Tối ưu điểm đón/trả theo yêu cầu riêng của bạn."],
+      ["#english-support ul li:nth-of-type(3)", "Fast confirmation updates", "Xác nhận dịch vụ tức thì, thủ tục đơn giản."],
+      ["#english-support ul li:nth-of-type(4)", "Support via WhatsApp or email", "Hỗ trợ đa kênh tiện lợi qua WhatsApp hoặc Email."],
       ["#english-support .contact-hero__actions a", "Chat with English support", "Nhắn bộ phận hỗ trợ tiếng Anh"],
       [".contact-main .contact-form-card h2", "Contact form", "Biểu mẫu liên hệ"],
       [".contact-form option:nth-of-type(1)", "Evening tour", "Tour buổi tối"],
@@ -155,23 +200,47 @@
       [".quick-contact-card__note", "Best for urgent requests.", "Phù hợp cho yêu cầu gấp."],
       [".contact-faq h2", "Extra info / FAQ", "Thông tin thêm / FAQ"]
     ]);
+    const mainContactHero = document.querySelector(".contact-hero:not(#english-support)");
+    if (mainContactHero) {
+      const eyebrow = mainContactHero.querySelector(".contact-hero__eyebrow");
+      const title = mainContactHero.querySelector("h1");
+      const intro = mainContactHero.querySelector("h1 + p");
+      if (title) {
+        title.textContent = t(
+          "Need help choosing a short tour in Hanoi?",
+          "Cần hỗ trợ chọn tour ngắn tại Hà Nội? Để chuyến công tác không chỉ là công việc, chúng tôi mang đến:"
+        );
+      }
+      if (eyebrow) {
+        eyebrow.textContent = "CONTACT US";
+        eyebrow.style.display = lang === "vi" ? "none" : "";
+      }
+      if (intro) {
+        intro.textContent = "We help business travelers with:";
+        intro.style.display = lang === "vi" ? "none" : "";
+      }
+    }
+
     setMany([
-      [".contact-faq summary:nth-of-type(1)", "Can I request hotel pickup?", "Tôi có thể yêu cầu đón tại khách sạn không?"],
+      [".contact-faq details:nth-of-type(1) summary", "Can I request hotel pickup?", "Tôi có thể yêu cầu đón tại khách sạn không?"],
       [".contact-faq details:nth-of-type(1) p", "Yes. Hotel pickup is available for most tours in central Hanoi.", "Có. Dịch vụ đón khách sạn áp dụng cho hầu hết tour ở trung tâm Hà Nội."],
-      [".contact-faq summary:nth-of-type(2)", "Can I ask for a private tour?", "Tôi có thể yêu cầu tour riêng không?"],
+      [".contact-faq details:nth-of-type(2) summary", "Can I ask for a private tour?", "Tôi có thể yêu cầu tour riêng không?"],
       [".contact-faq details:nth-of-type(2) p", "Yes. Private tours can be arranged based on your schedule.", "Có. Tour riêng có thể sắp xếp theo lịch của bạn."],
-      [".contact-faq summary:nth-of-type(3)", "Can I book a same-day evening tour?", "Tôi có thể đặt tour tối trong ngày không?"],
+      [".contact-faq details:nth-of-type(3) summary", "Can I book a same-day evening tour?", "Tôi có thể đặt tour tối trong ngày không?"],
       [".contact-faq details:nth-of-type(3) p", "Usually yes, subject to guide and transport availability.", "Thường là có, tùy theo tình trạng hướng dẫn viên và phương tiện."],
-      [".contact-faq summary:nth-of-type(4)", "Can you arrange airport drop-off after the tour?", "Bạn có thể sắp xếp trả sân bay sau tour không?"],
+      [".contact-faq details:nth-of-type(4) summary", "Can you arrange airport drop-off after the tour?", "Bạn có thể sắp xếp trả sân bay sau tour không?"],
       [".contact-faq details:nth-of-type(4) p", "Yes. Share your flight time and we can build it into your route.", "Có. Hãy gửi giờ bay để chúng tôi lồng ghép vào lịch trình."],
       [".contact-cta h2", "Need a quick answer tonight?", "Cần phản hồi nhanh tối nay?"],
-      [".contact-cta a", "WhatsApp us now", "Nhắn WhatsApp ngay"]
+      [".contact-cta a", "WhatsApp us now", "Nhắn WhatsApp ngay"],
+      [".contact-footer__inner a:nth-of-type(2)", "Tours", "Tour"],
+      [".contact-footer__inner a:nth-of-type(3)", "Contact", "Liên hệ"],
+      [".contact-footer__inner a:nth-of-type(4)", "Policy", "Chính sách"]
     ]);
     setPlaceholder(".contact-form input[name='availableTime']", "e.g. Tonight after 6 PM", "VD: Tối nay sau 18:00");
-  } else if (path.endsWith("/policy.html")) {
+  } else if (isPage("policy")) {
     setMany([
-      [".policy-header__nav a[href='index.html']", "Back to Home", "Về trang chủ"],
-      [".policy-header__nav a[href='contact.html']", "Contact", "Liên hệ"],
+      [".policy-header__nav a:first-child", "Back to Home", "Về trang chủ"],
+      [".policy-header__nav a:nth-of-type(2)", "Contact", "Liên hệ"],
       [".policy-article h1", "Tourguide Policy", "Chính sách Tourguide"],
       [".policy-lead", "Welcome to Tourguide. By booking a tour or using our website, you agree to the following policies.", "Chào mừng đến với Tourguide. Khi đặt tour hoặc sử dụng website, bạn đồng ý với các chính sách sau."],
       [".policy-article section:nth-of-type(1) h2", "1. Booking and Payment", "1. Đặt chỗ và thanh toán"],
@@ -191,7 +260,7 @@
       [".policy-article section:nth-of-type(8) h2", "8. Contact Us", "8. Liên hệ"],
       [".policy-article section:nth-of-type(8) p", "For questions regarding bookings, cancellations, or policies, please contact our support team through the contact information provided on the website.", "Nếu bạn có câu hỏi về đặt tour, hủy tour hoặc chính sách, vui lòng liên hệ đội ngũ hỗ trợ qua thông tin liên hệ trên website."]
     ]);
-  } else if (path.endsWith("/english-support.html")) {
+  } else if (isPage("english-support")) {
     setMany([
       [".page-header__inner a[href='booking.html']", "Back to booking", "Quay lại đặt tour"],
       [".card h1", "English Support", "Hỗ trợ tiếng Anh"],
@@ -209,12 +278,16 @@
     if (!supported.has(nextLanguage)) return;
     try {
       window.localStorage.setItem(STORAGE_KEY, nextLanguage);
-    } catch (_) {
-      // Ignore storage errors and rely on URL param
-    }
+    } catch (_) {}
+
+    const filename = window.location.pathname.split("/").pop() || "index-vi.html";
+    // Strip existing -vi / -en suffix to get the base filename
+    const baseName = filename.replace(/-(?:vi|en)\.html$/i, ".html");
+    const targetFile = baseName.replace(".html", "-" + nextLanguage + ".html");
 
     const nextUrl = new URL(window.location.href);
-    nextUrl.searchParams.set("lang", nextLanguage);
+    nextUrl.pathname = nextUrl.pathname.replace(filename, targetFile);
+    nextUrl.search = "";
     window.location.href = nextUrl.toString();
   });
 })();

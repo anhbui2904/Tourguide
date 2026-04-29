@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tourguide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/header.css" />
+    <link rel="stylesheet" href="styles/hero.css" />
+    <link rel="stylesheet" href="styles/time-selection.css" />
+    <link rel="stylesheet" href="styles/why-choose.css" />
+    <link rel="stylesheet" href="styles/how-it-works.css" />
+    <link rel="stylesheet" href="styles/final-cta.css" />
+<script>try { localStorage.setItem("tourguide-language", "vi"); } catch (_) {}</script>
+    <link rel="stylesheet" href="styles/quick-contact.css" />
+</head>
+  <body>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <button type="button" class="site-header__logo">Logo</button>
+        <span class="site-header__sep" aria-hidden="true">|</span>
+        <nav class="site-header__nav" aria-label="Main navigation">
+          <a href="tours-vi.html" class="site-header__nav-btn">Tours</a>
+          <span class="site-header__sep" aria-hidden="true">|</span>
+          <a href="#by-time" class="site-header__nav-btn">By Time</a>
+          <span class="site-header__sep" aria-hidden="true">|</span>
+          <a href="contact-vi.html?inquiryType=Private%20tour#contact-form" class="site-header__nav-btn">Private Tours</a>
+          <span class="site-header__sep" aria-hidden="true">|</span>
+          <a href="contact-vi.html" class="site-header__nav-btn">Contact</a>
+        </nav>
+        <div class="site-header__lang">
+          <select id="site-language-select" name="siteLanguage" aria-label="Language">
+            <option value="en">English</option>
+            <option value="vi">Vietnamese</option>
+          </select>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__inner">
+          <h1 id="hero-title" class="hero__title">
+            Short tours for business travelers in Hanoi
+          </h1>
+          <p class="hero__sub">
+            Explore Hanoi after work, between meetings, or before your flight.
+            Pickup available. Back on time.
+          </p>
+          <div class="hero__actions">
+            <a href="tours-vi.html" class="hero__btn hero__btn--primary">Browse tours</a>
+            <a href="contact-vi.html" class="hero__btn hero__btn--secondary">Contact</a>
+          </div>
+        </div>
+        <a class="hero__scroll" href="#content" aria-label="Scroll to content">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 9l6 6 6-6" />
+          </svg>
+        </a>
+      </section>
+      <section class="time-selection" id="by-time" aria-labelledby="time-selection-title">
+        <div class="time-selection__inner">
+          <h2 id="time-selection-title" class="time-selection__title">
+            Hãy lựa chọn theo thời gian của bạn
+          </h2>
+          <div class="time-selection__grid" role="list">
+            <button type="button" class="time-selection__card" role="listitem" data-filter="tonight">
+              <img
+                src="https://cdn-media.sforum.vn/storage/app/media/wp-content/uploads/2024/01/dia-diem-du-lich-o-ha-noi-thumb.jpg"
+                alt="Hanoi view for Tonight option"
+                class="time-selection__image time-selection__image--1"
+              />
+              <span class="time-selection__label">Tonight</span>
+            </button>
+            <button type="button" class="time-selection__card" role="listitem" data-filter="2-3-hours">
+              <img
+                src="https://storage.attractionsvietnam.com/images/m-1/5Rotl5b9nzlUt7Dv.jpg?w=1200&fm=webp&q=80"
+                alt="Hanoi view for 2-3 hours option"
+                class="time-selection__image time-selection__image--2"
+              />
+              <span class="time-selection__label">2-3 hours</span>
+            </button>
+            <button type="button" class="time-selection__card" role="listitem" data-filter="half-day">
+              <img
+                src="https://ik.imagekit.io/tvlk/dam/i/01k3wtedg6ne0a0ysg2vjps0t4.png?tr=q-70,c-at_max,w-1000,h-600"
+                alt="Hanoi view for Half day option"
+                class="time-selection__image time-selection__image--3"
+              />
+              <span class="time-selection__label">Half day</span>
+            </button>
+            <button type="button" class="time-selection__card" role="listitem" data-filter="1-day">
+              <img
+                src="images/cuao.jpg"
+                alt="Hanoi view for 1 day option"
+                class="time-selection__image time-selection__image--4"
+              />
+              <span class="time-selection__label">1 day</span>
+            </button>
+            <button type="button" class="time-selection__card" role="listitem" data-filter="weekend">
+              <img
+                src="https://www.homepaylater.vn/static/c385e533c4ae6fd0082321567fe11053/9d72c/1_ho_hoan_kiem_nam_ngay_trung_tam_ha_noi_va_la_mot_bieu_tuong_cua_thanh_pho_2612ef4c2f.jpg"
+                alt="Hanoi view for Weekend option"
+                class="time-selection__image time-selection__image--5"
+              />
+              <span class="time-selection__label">Weekend</span>
+            </button>
+          </div>
+        </div>
+      </section>
+      <div id="content" class="page-main" tabindex="-1">
+        <section class="tour-list" aria-labelledby="tour-list-title">
+          <h3 id="tour-list-title" class="tour-list__title">Suggested tours</h3>
+          <p class="tour-list__meta" id="tour-filter-status">
+            Choose a time slot to see matching suggested tours.
+          </p>
+          <div class="tour-list__grid" id="tour-list-grid"></div>
+        </section>
+      </div>
+      <section class="why-choose" aria-labelledby="why-choose-title">
+        <div class="why-choose__inner">
+          <h2 id="why-choose-title" class="why-choose__title">WHY CHOOSE US</h2>
+          <div class="why-choose__grid">
+            <article class="why-card">
+              <img src="https://nads.1cdn.vn/2024/07/10/W_z5620227067098_17422a1d9f705e524396421d93fb68c1_1.jpg" alt="" class="why-card__image why-card__image--1" />
+              <h3 class="why-card__label">Hotel pickup</h3>
+            </article>
+            <article class="why-card">
+              <img src="https://bazaarvietnam.vn/wp-content/uploads/2023/12/harper-bazaar-kinh-nghiem-du-lich-ha-noi-16.jpeg" alt="" class="why-card__image why-card__image--2" />
+              <h3 class="why-card__label">Easy booking</h3>
+            </article>
+            <article class="why-card">
+              <img src="https://tl.cdnchinhphu.vn/344445545208135680/2026/4/12/khach-du-lich-17759659433151545650648.jpg" alt="" class="why-card__image why-card__image--3" />
+              <h3 class="why-card__label">Back on time</h3>
+            </article>
+            <article class="why-card">
+              <img src="https://ktmt.vnmediacdn.com/images/2023/02/16/13-1676537230-anh-1.jpg" alt="" class="why-card__image why-card__image--4" />
+              <h3 class="why-card__label">English support</h3>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="how-it-works" aria-labelledby="how-it-works-title">
+        <div class="how-it-works__inner">
+          <h2 id="how-it-works-title" class="how-it-works__title">HOW IT WORKS</h2>
+          <div class="how-it-works__grid">
+            <article class="how-card">
+              <div class="how-card__top">
+                <span class="how-card__number">1</span>
+                <img src="https://thanhnien.mediacdn.vn/Uploaded/tiendung/2022_09_21/78b0bcc5-d37b-4301-8ee3-679d35df3c17-2002.jpeg" alt="" class="how-card__image how-card__image--1" />
+              </div>
+              <h3 class="how-card__heading">Choose your free time</h3>
+              <p class="how-card__text">Pick Tonight, 2-3 hours, Half day, 1 day, or Weekend.</p>
+            </article>
+            <article class="how-card">
+              <div class="how-card__top">
+                <span class="how-card__number">2</span>
+                <img src="https://cloudcdnvod.tek4tv.vn/MAM/attach/upload/04082024214353/214353_36phophuong.jpg" alt="" class="how-card__image how-card__image--2" />
+              </div>
+              <h3 class="how-card__heading">Pick a tour</h3>
+              <p class="how-card__text">Select an itinerary that matches your schedule and mood.</p>
+            </article>
+            <article class="how-card">
+              <div class="how-card__top">
+                <span class="how-card__number">3</span>
+                <img src="https://media.vneconomy.vn/images/upload/2025/04/29/541cdf45-cbd1-4fbd-bc89-c839d7e0fe37.png" alt="" class="how-card__image how-card__image--3" />
+              </div>
+              <h3 class="how-card__heading">Get picked up and enjoy</h3>
+              <p class="how-card__text">Meet your guide at hotel pickup and explore stress-free.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="final-cta" aria-labelledby="final-cta-title">
+        <div class="final-cta__inner">
+          <p class="final-cta__eyebrow">FINAL CTA</p>
+          <h2 id="final-cta-title" class="final-cta__title">
+            Only free tonight? Find a tour that fits your schedule.
+          </h2>
+          <div class="final-cta__actions">
+            <a href="tours-vi.html" class="final-cta__btn final-cta__btn--primary">Browse tours</a>
+            <a href="contact-vi.html" class="final-cta__btn final-cta__btn--secondary">Contact</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <section class="site-footer__links" aria-label="Footer links">
+          <div class="site-footer__col">
+            <h4>Tours</h4>
+            <a href="tours-vi.html">Browse tours</a>
+            <a href="index-vi.html#by-time">By time</a>
+            <a href="contact.html">Private tours</a>
+          </div>
+          <div class="site-footer__col">
+            <h4>Support</h4>
+            <a href="contact.html">Contact</a>
+            <a href="contact.html#faq">FAQ</a>
+            <a href="policy-vi.html">Policy</a>
+          </div>
+          <div class="site-footer__col">
+            <h4>For partners</h4>
+            <a href="contact.html">About</a>
+            <a href="contact.html">Partner with us</a>
+          </div>
+          <div class="site-footer__col">
+            <h4>Quick contact</h4>
+            <a href="https://wa.me/84842204679" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            <a href="https://line.me/" target="_blank" rel="noopener noreferrer">LINE</a>
+            <a href="mailto:hello@tourguide.vn">Email</a>
+          </div>
+        </section>
+
+        <section class="site-footer__meta" aria-label="Footer settings">
+          <p>Currency — USD / VND</p>
+          <p>Payments — Visa • Mastercard • Bank transfer</p>
+        </section>
+
+        <section class="site-footer__bottom" aria-label="Footer bottom">
+          <div class="site-footer__social">
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://line.me/" target="_blank" rel="noopener noreferrer">LINE</a>
+          </div>
+        </section>
+
+        <section class="site-footer__copyright" aria-label="Copyright">
+          <p>© 2026 Tourguide Hanoi</p>
+        </section>
+      </div>
+    </footer>
+<script src="scripts/tours-data.js"></script>
+<script src="scripts/time-filter.js"></script>
+<script src="scripts/language-switcher.js"></script>
+      <a class="quick-viber-contact" href="viber://chat?number=%2B842204679" aria-label="Quick contact via Viber at +842204679">
+      <span>Viber</span>
+      <span class="quick-viber-contact__number">+842204679</span>
+    </a>
+</body>
+</html>

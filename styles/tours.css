@@ -57,6 +57,31 @@ a {
   text-decoration: none;
 }
 
+.tours-footer__lang {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  color: #4b5f80;
+  margin-left: auto;
+}
+
+.tours-footer__lang label {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.tours-footer__lang select {
+  font-family: inherit;
+  font-size: 0.85rem;
+  border: 1px solid #dfe5ef;
+  border-radius: 4px;
+  padding: 0.2rem 0.4rem;
+  color: #1d2f50;
+  background: #fff;
+  cursor: pointer;
+}
+
 .tours-header__nav a:hover,
 .tours-footer__inner a:hover {
   text-decoration: underline;
@@ -76,14 +101,30 @@ a {
   padding: 1rem 1.1rem;
 }
 
+.tours-hero {
+  position: relative;
+  overflow: hidden;
+  min-height: 180px;
+  display: grid;
+  align-content: end;
+  background-image:
+    linear-gradient(rgba(14, 34, 58, 0.48), rgba(14, 34, 58, 0.48)),
+    url("https://cdn-media.sforum.vn/storage/app/media/wp-content/uploads/2024/01/dia-diem-du-lich-o-ha-noi-thumb.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
 .tours-hero h1 {
   margin: 0;
   font-size: clamp(1.35rem, 2.6vw, 1.95rem);
+  color: #fff;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
 }
 
 .tours-hero p {
   margin: 0.4rem 0 0;
-  color: #4d607d;
+  color: #f1f6ff;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.2);
 }
 
 .tours-filters {
@@ -96,6 +137,38 @@ a {
   display: flex;
   flex-wrap: wrap;
   gap: 0.55rem;
+}
+
+.tours-filter-selects {
+  display: none;
+}
+
+.tours-filter-select {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.tours-filter-select span {
+  color: #334a66;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.tours-filter-select select {
+  width: 100%;
+  border: 1px solid #cdd8ea;
+  border-radius: 12px;
+  background: #f8faff;
+  color: #1d2f50;
+  padding: 0.7rem 0.85rem;
+  font: inherit;
+  font-size: 0.92rem;
+  cursor: pointer;
+}
+
+.tours-filter-select select:focus-visible {
+  outline: 2px solid #1e6fd9;
+  outline-offset: 2px;
 }
 
 .filter-chip {
@@ -223,6 +296,15 @@ a {
 }
 
 @media (max-width: 700px) {
+  .tours-filters__group {
+    display: none;
+  }
+
+  .tours-filter-selects {
+    display: grid;
+    gap: 0.75rem;
+  }
+
   .tours-grid {
     grid-template-columns: 1fr;
   }
@@ -244,15 +326,6 @@ a {
     margin-left: 0;
     width: 100%;
     justify-content: flex-start;
-  }
-
-  .tours-filters__group {
-    gap: 0.4rem;
-  }
-
-  .filter-chip {
-    width: 100%;
-    text-align: left;
   }
 
   .tours-hero,

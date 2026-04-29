@@ -12,18 +12,28 @@
     />
     <link rel="stylesheet" href="styles/header.css" />
     <link rel="stylesheet" href="styles/tour-detail.css" />
-  </head>
+    <link rel="stylesheet" href="styles/quick-contact.css" />
+</head>
   <body>
     <header class="site-header">
       <div class="site-header__inner">
-        <a class="site-header__logo" href="index.html">Logo</a>
+        <a class="site-header__logo" href="index-vi.html">Logo</a>
+        <div class="site-header__lang">
+          <select id="site-language-select" name="siteLanguage" aria-label="Language">
+            <option value="en">English</option>
+            <option value="vi">Vietnamese</option>
+          </select>
+        </div>
       </div>
     </header>
     <main class="detail-page">
       <div class="detail-page__inner" id="tour-detail-root"></div>
     </main>
-    <script src="scripts/language-switcher.js"></script>
-    <script src="scripts/tours-data.js"></script>
-    <script src="scripts/tour-detail.js"></script>
-  </body>
+<script src="scripts/tours-data.js"></script>
+<script src="scripts/tour-detail.js"></script>
+      <a class="quick-viber-contact" href="viber://chat?number=%2B842204679" aria-label="Quick contact via Viber at +842204679">
+      <span>Viber</span>
+      <span class="quick-viber-contact__number">+842204679</span>
+    </a>
+</body>
 </html>

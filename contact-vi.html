@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Tourguide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/contact.css" />
+<script>try { localStorage.setItem("tourguide-language", "vi"); } catch (_) {}</script>
+    <link rel="stylesheet" href="styles/quick-contact.css" />
+</head>
+  <body>
+    <header class="contact-header">
+      <div class="contact-header__inner">
+        <a class="contact-header__logo" href="index-vi.html">Logo</a>
+        <nav class="contact-header__nav" aria-label="Contact top navigation">
+          <a href="index-vi.html">Back to Home</a>
+          <span aria-hidden="true">|</span>
+          <a href="https://wa.me/84842204679" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <span aria-hidden="true">|</span>
+          <label for="site-language-select" class="contact-header__lang-label">Language</label>
+          <select id="site-language-select" name="siteLanguage" aria-label="Language">
+            <option value="en">English</option>
+            <option value="vi">Vietnamese</option>
+          </select>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="contact-hero">
+        <div class="contact-hero__inner">
+          <p class="contact-hero__eyebrow">CONTACT US</p>
+          <h1>Need help choosing a short tour in Hanoi?</h1>
+          <p>We help business travelers with:</p>
+          <ul>
+            <li>evening tours</li>
+            <li>private tours</li>
+            <li>hotel pickup</li>
+            <li>airport drop-off</li>
+            <li>last-minute requests</li>
+          </ul>
+          <div class="contact-hero__actions">
+            <a href="https://wa.me/84842204679" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp"
+              >Chat on WhatsApp</a
+            >
+            <a href="#contact-form" class="btn btn--secondary">Send an inquiry</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-hero" id="english-support">
+        <div class="contact-hero__inner">
+          <p class="contact-hero__eyebrow">ENGLISH SUPPORT</p>
+          <h2>Support in English for your booking</h2>
+          <p>Our team can assist you quickly before and after booking.</p>
+          <ul>
+            <li>Tour recommendation by your free time</li>
+            <li>Pickup and return planning</li>
+            <li>Fast confirmation updates</li>
+            <li>Support via WhatsApp or email</li>
+          </ul>
+          <div class="contact-hero__actions">
+            <a href="https://wa.me/84842204679" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp"
+              >Chat with English support</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-main" id="contact-form">
+        <div class="contact-main__inner">
+          <div class="contact-form-card">
+            <h2>Contact form</h2>
+            <form class="contact-form">
+              <label>
+                Full name
+                <input type="text" name="fullName" required />
+              </label>
+              <label>
+                Email
+                <input type="email" name="email" required />
+              </label>
+              <label>
+                Phone / WhatsApp
+                <input type="text" name="phone" />
+              </label>
+              <label>
+                Inquiry type
+                <select name="inquiryType">
+                  <option>Evening tour</option>
+                  <option>Private tour</option>
+                  <option>Airport drop-off</option>
+                  <option>Custom request</option>
+                </select>
+              </label>
+              <label>
+                Available time
+                <input type="text" name="availableTime" placeholder="e.g. Tonight after 6 PM" />
+              </label>
+              <label>
+                Pickup location
+                <input type="text" name="pickupLocation" />
+              </label>
+              <label>
+                Message
+                <textarea name="message" rows="5"></textarea>
+              </label>
+              <button type="submit" class="btn btn--primary">Send request</button>
+            </form>
+          </div>
+
+          <aside class="quick-contact-card">
+            <h2>Quick contact</h2>
+            <dl>
+              <dt>WhatsApp</dt>
+              <dd><a href="https://wa.me/84842204679" target="_blank" rel="noopener noreferrer">Chat now</a></dd>
+
+              <dt>Viber</dt>
+              <dd><a href="viber://chat?number=%2B842204679">Message us</a></dd>
+
+              <dt>LINE</dt>
+              <dd><a href="https://line.me/" target="_blank" rel="noopener noreferrer">Add us</a></dd>
+
+              <dt>Telegram</dt>
+              <dd><a href="https://t.me/" target="_blank" rel="noopener noreferrer">Open chat</a></dd>
+
+              <dt>Email</dt>
+              <dd><a href="mailto:hello@tourguide.vn">hello@tourguide.vn</a></dd>
+
+              <dt>Phone</dt>
+              <dd><a href="tel:+84842204679">+84 842 204 679</a></dd>
+            </dl>
+            <p class="quick-contact-card__note">Best for urgent requests.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="contact-faq" id="faq">
+        <div class="contact-faq__inner">
+          <h2>Extra info / FAQ</h2>
+          <details>
+            <summary>Can I request hotel pickup?</summary>
+            <p>Yes. Hotel pickup is available for most tours in central Hanoi.</p>
+          </details>
+          <details>
+            <summary>Can I ask for a private tour?</summary>
+            <p>Yes. Private tours can be arranged based on your schedule.</p>
+          </details>
+          <details>
+            <summary>Can I book a same-day evening tour?</summary>
+            <p>Usually yes, subject to guide and transport availability.</p>
+          </details>
+          <details>
+            <summary>Can you arrange airport drop-off after the tour?</summary>
+            <p>Yes. Share your flight time and we can build it into your route.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="contact-cta">
+        <div class="contact-cta__inner">
+          <h2>Need a quick answer tonight?</h2>
+          <a href="https://wa.me/84842204679" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp"
+            >WhatsApp us now</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <footer class="contact-footer">
+      <div class="contact-footer__inner">
+        <a href="index-vi.html">Logo</a>
+        <span>|</span>
+        <a href="index-vi.html#by-time">Tours</a>
+        <span>|</span>
+        <a href="contact-vi.html">Contact</a>
+        <span>|</span>
+        <a href="policy-vi.html">Policy</a>
+        <span>|</span>
+        <a href="https://wa.me/84842204679" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      </div>
+    </footer>
+<script src="scripts/language-switcher.js"></script>
+<script src="scripts/contact.js"></script>
+<script>
+      (function () {
+        const params = new URLSearchParams(window.location.search);
+        const inquiryType = params.get("inquiryType");
+        if (!inquiryType) return;
+
+        const inquirySelect = document.querySelector('select[name="inquiryType"]');
+        if (!inquirySelect) return;
+
+        const targetValue = inquiryType.trim().toLowerCase();
+        const matchedOption = [...inquirySelect.options].find(
+          (option) => option.textContent.trim().toLowerCase() === targetValue
+        );
+
+        if (matchedOption) {
+          inquirySelect.value = matchedOption.value;
+        }
+      })();
+    </script>
+      <a class="quick-viber-contact" href="viber://chat?number=%2B842204679" aria-label="Quick contact via Viber at +842204679">
+      <span>Viber</span>
+      <span class="quick-viber-contact__number">+842204679</span>
+    </a>
+</body>
+</html>

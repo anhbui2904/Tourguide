@@ -11,15 +11,23 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles/contact.css" />
-  </head>
+<script>try { localStorage.setItem("tourguide-language", "vi"); } catch (_) {}</script>
+    <link rel="stylesheet" href="styles/quick-contact.css" />
+</head>
   <body>
     <header class="contact-header">
       <div class="contact-header__inner">
-        <a class="contact-header__logo" href="index.html">Logo</a>
+        <a class="contact-header__logo" href="index-vi.html">Logo</a>
         <nav class="contact-header__nav" aria-label="Contact top navigation">
-          <a href="index.html">Back to Home</a>
+          <a href="index-vi.html">Back to Home</a>
           <span aria-hidden="true">|</span>
           <a href="https://wa.me/84842204679" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <span aria-hidden="true">|</span>
+          <label for="site-language-select" class="contact-header__lang-label">Language</label>
+          <select id="site-language-select" name="siteLanguage" aria-label="Language">
+            <option value="en">English</option>
+            <option value="vi">Vietnamese</option>
+          </select>
         </nav>
       </div>
     </header>
@@ -114,7 +122,7 @@
               <dd><a href="https://wa.me/84842204679" target="_blank" rel="noopener noreferrer">Chat now</a></dd>
 
               <dt>Viber</dt>
-              <dd><a href="viber://chat?number=%2B84842204679">Message us</a></dd>
+              <dd><a href="viber://chat?number=%2B842204679">Message us</a></dd>
 
               <dt>LINE</dt>
               <dd><a href="https://line.me/" target="_blank" rel="noopener noreferrer">Add us</a></dd>
@@ -167,19 +175,20 @@
 
     <footer class="contact-footer">
       <div class="contact-footer__inner">
-        <a href="index.html">Logo</a>
+        <a href="index-vi.html">Logo</a>
         <span>|</span>
-        <a href="index.html#by-time">Tours</a>
+        <a href="index-vi.html#by-time">Tours</a>
         <span>|</span>
         <a href="contact.html">Contact</a>
         <span>|</span>
-        <a href="policy.html">Policy</a>
+        <a href="policy-vi.html">Policy</a>
         <span>|</span>
         <a href="https://wa.me/84842204679" target="_blank" rel="noopener noreferrer">WhatsApp</a>
       </div>
     </footer>
-    <script src="scripts/language-switcher.js"></script>
-    <script>
+<script src="scripts/language-switcher.js"></script>
+<script src="scripts/contact.js"></script>
+<script>
       (function () {
         const params = new URLSearchParams(window.location.search);
         const inquiryType = params.get("inquiryType");
@@ -198,5 +207,9 @@
         }
       })();
     </script>
-  </body>
+      <a class="quick-viber-contact" href="viber://chat?number=%2B842204679" aria-label="Quick contact via Viber at +842204679">
+      <span>Viber</span>
+      <span class="quick-viber-contact__number">+842204679</span>
+    </a>
+</body>
 </html>

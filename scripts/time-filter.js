@@ -4,8 +4,20 @@ const tourListGrid = document.getElementById("tour-list-grid");
 const browseTourTriggers = Array.from(document.querySelectorAll('[data-action="browse-tours"]'));
 const byTimeSection = document.getElementById("by-time");
 const tours = Array.isArray(window.TOURS) ? window.TOURS : [];
-const lang = window.TOURGUIDE_LANG || "en";
+const resolveLang = () => {
+  if (window.TOURGUIDE_LANG === "vi" || window.TOURGUIDE_LANG === "en") {
+    return window.TOURGUIDE_LANG;
+  }
+  try {
+    const saved = window.localStorage.getItem("tourguide-language");
+    if (saved === "vi" || saved === "en") return saved;
+  } catch (_) {}
+  const htmlLang = (document.documentElement.lang || "").toLowerCase();
+  return htmlLang === "vi" ? "vi" : "en";
+};
+const lang = resolveLang();
 const t = (en, vi) => (lang === "vi" ? vi : en);
+const detailLangParam = `lang=${encodeURIComponent(lang)}`;
 
 let activeFilter = null;
 
@@ -23,14 +35,18 @@ const renderTours = (filter) => {
 
   tourListGrid.innerHTML = matchedTours
     .map(
-      (tour) => `
+      (tour) => {
+        const title = t(tour.title, tour.titleVi || tour.title);
+        const shortInfo = t(tour.shortInfo, tour.shortInfoVi || tour.shortInfo);
+        return `
       <article class="tour-card">
-        <img class="tour-card__image" src="${tour.image}" alt="${tour.title}" />
-        <h4 class="tour-card__name">${tour.title}</h4>
-        <p class="tour-card__info">${tour.durationLabel} • ${tour.shortInfo}</p>
-        <a class="tour-card__link" href="tour-detail.html?id=${tour.id}">${t("View details", "Xem chi tiết")}</a>
+        <img class="tour-card__image" src="${tour.image}" alt="${title}" />
+        <h4 class="tour-card__name">${title}</h4>
+        <p class="tour-card__info">${tour.durationLabel} • ${shortInfo}</p>
+        <a class="tour-card__link" href="tour-detail.html?id=${encodeURIComponent(tour.id)}&${detailLangParam}">${t("View details", "Xem chi tiết")}</a>
       </article>
-    `
+    `;
+      }
     )
     .join("");
 };

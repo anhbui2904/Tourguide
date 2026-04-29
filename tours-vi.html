@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tours | Tourguide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/tours.css" />
+    <script>try { localStorage.setItem("tourguide-language", "vi"); } catch (_) {}</script>
+  </head>
+  <body>
+    <header class="tours-header">
+      <div class="tours-header__inner">
+        <a href="index-vi.html" class="tours-header__logo">Logo</a>
+        <nav class="tours-header__nav" aria-label="Tours page navigation">
+          <a href="index-vi.html">Trang chủ</a>
+          <span aria-hidden="true">|</span>
+          <a href="contact-vi.html">Liên hệ</a>
+          <span aria-hidden="true">|</span>
+          <a href="https://wa.me/84842204679" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="tours-page">
+      <section class="tours-hero">
+        <h1>Browse tours in Hanoi</h1>
+        <p>Short tours and day trips for business travelers</p>
+      </section>
+
+      <section class="tours-filters" aria-label="Filter bar">
+        <div class="tours-filters__group" id="time-filter-group">
+          <button type="button" class="filter-chip" data-time="tonight">Tonight</button>
+          <button type="button" class="filter-chip" data-time="2-3-hours">2-3 hours</button>
+          <button type="button" class="filter-chip" data-time="half-day">Half day</button>
+          <button type="button" class="filter-chip" data-time="1-day">1 day</button>
+          <button type="button" class="filter-chip" data-time="weekend">Weekend</button>
+        </div>
+        <div class="tours-filters__group" id="service-filter-group">
+          <button type="button" class="filter-chip" data-service="hotel-pickup">Hotel pickup</button>
+          <button type="button" class="filter-chip" data-service="private">Private</button>
+          <button type="button" class="filter-chip" data-service="airport-drop-off">Airport drop-off</button>
+        </div>
+        <div class="tours-filter-selects" aria-label="Mobile filters">
+          <label class="tours-filter-select" for="tour-time-select">
+            <span>Thời gian</span>
+            <select id="tour-time-select">
+              <option value="">Tất cả thời gian</option>
+              <option value="tonight">Tonight</option>
+              <option value="2-3-hours">2-3 hours</option>
+              <option value="half-day">Half day</option>
+              <option value="1-day">1 day</option>
+              <option value="weekend">Weekend</option>
+            </select>
+          </label>
+          <label class="tours-filter-select" for="tour-service-select">
+            <span>Dịch vụ</span>
+            <select id="tour-service-select">
+              <option value="">Tất cả dịch vụ</option>
+              <option value="hotel-pickup">Hotel pickup</option>
+              <option value="private">Private</option>
+              <option value="airport-drop-off">Airport drop-off</option>
+            </select>
+          </label>
+        </div>
+      </section>
+
+      <section class="tours-results">
+        <p id="tours-result-info">Showing 0 tours</p>
+      </section>
+
+      <section class="tours-grid" id="tours-grid"></section>
+
+      <section class="tours-help">
+        <p>Need help choosing a tour?</p>
+        <div class="tours-help__actions">
+          <a href="contact-vi.html">Contact us</a>
+          <a href="https://wa.me/84842204679" target="_blank" rel="noopener noreferrer">WhatsApp us</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="tours-footer">
+      <div class="tours-footer__inner">
+        <a href="index-vi.html">Logo</a>
+        <span aria-hidden="true">|</span>
+        <a href="contact-vi.html">Liên hệ</a>
+        <span aria-hidden="true">|</span>
+        <a href="policy-vi.html">Chính sách</a>
+        <span aria-hidden="true">|</span>
+        <a href="https://wa.me/84842204679" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <span aria-hidden="true">|</span>
+        <div class="tours-footer__lang">
+          <label for="site-language-select">Language</label>
+          <select id="site-language-select" name="siteLanguage">
+            <option value="en">English</option>
+            <option value="vi">Vietnamese</option>
+          </select>
+        </div>
+      </div>
+    </footer>
+
+    <script src="scripts/language-switcher.js"></script>
+    <script src="scripts/tours-data.js"></script>
+    <script src="scripts/tours-page.js"></script>
+  </body>
+</html>

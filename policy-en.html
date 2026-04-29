@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Tourguide Policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/policy.css" />
+<script>
+  try { localStorage.setItem("tourguide-language", "en"); } catch (_) {}
+  window.TOURGUIDE_LANG = "en";
+</script>
+    <link rel="stylesheet" href="styles/quick-contact.css" />
+</head>
+<body>
+<header class="tg-header">
+  <div class="tg-header__inner">
+    <a class="tg-logo" href="index-en.html">
+      <span class="tg-logo__mark" aria-hidden="true">
+        <img src="images/logo.svg" alt="Tourguide" />
+      </span>
+      <span>Tourguide</span>
+    </a>
+    <nav class="tg-nav" aria-label="Main navigation">
+      <a href="index-en.html">Home</a>
+      <a href="tours-en.html">Domestic tours</a>
+      <a href="tours-en.html">International tours</a>
+      <a href="#">Offers</a>
+      <a href="#">About us</a>
+      <a href="contact-en.html">Contact</a>
+    </nav>
+    <div class="tg-header__actions">
+      <a href="#" class="tg-login">Log in</a>
+      <div class="tg-lang-wrap">
+        <button class="tg-lang" id="lang-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Language">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M3 12h18"/>
+            <path d="M12 3a14 14 0 0 1 0 18"/>
+            <path d="M12 3a14 14 0 0 0 0 18"/>
+          </svg>
+        </button>
+        <div class="tg-lang__menu" id="lang-menu" role="menu">
+          <button type="button" data-lang="vi">Tiếng Việt</button>
+          <button type="button" data-lang="en" class="is-active">English</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="policy-page">
+  <div class="policy-tabs" role="tablist">
+    <button class="policy-tab is-active" data-tab="summary" role="tab" aria-selected="true">Tourguide Policy</button>
+    <button class="policy-tab" data-tab="terms" role="tab" aria-selected="false">Terms &amp; Conditions</button>
+  </div>
+
+  <!-- TAB 1 -->
+  <section class="policy-panel is-active" id="panel-summary" role="tabpanel">
+    <div class="policy-hero">
+      <div class="policy-hero__text">
+        <h1>Tourguide Policy</h1>
+        <p class="policy-hero__subtitle">A short, easy-to-read summary for travelers</p>
+        <p class="policy-hero__desc">We keep our policy transparent and clear so that you can travel with peace of mind.</p>
+        <a class="policy-hero__cta" href="tours-en.html">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.5 8.5 8 10 4.5-1.5 8-5 8-10V6l-8-4Z"/></svg>
+          Travel worry-free with Tourguide
+        </a>
+      </div>
+      <div class="policy-hero__image">
+        <img src="images/hero-bg.png" alt="Travel with Tourguide" />
+      </div>
+    </div>
+
+    <div class="policy-accordion">
+      <details class="policy-item" open>
+        <summary class="policy-item__summary">
+          <span class="policy-item__icon">
+            <img src="images/Dttt.png" alt="" />
+          </span>
+          <span class="policy-item__label">
+            <span class="policy-item__title">Booking &amp; payment</span>
+            <span class="policy-item__subtitle">How to book, payment methods, timing and service confirmation.</span>
+          </span>
+          <svg class="policy-item__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="policy-item__body">
+          You can book directly on the website, WhatsApp or email. Tourguide will send a confirmation with payment instructions. Your booking is held once a deposit or full payment is received.
+        </div>
+      </details>
+
+      <details class="policy-item">
+        <summary class="policy-item__summary">
+          <span class="policy-item__icon">
+            <img src="images/Htht.png" alt="" />
+          </span>
+          <span class="policy-item__label">
+            <span class="policy-item__title">Cancellation &amp; refund</span>
+            <span class="policy-item__subtitle">Cancellation rules and refund amounts by cancellation time.</span>
+          </span>
+          <svg class="policy-item__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="policy-item__body">
+          Cancel 72h+ in advance: 100% refund. 48h: 70% refund. Within 24h or no-show: non-refundable. Third-party fees are non-refundable.
+        </div>
+      </details>
+
+      <details class="policy-item">
+        <summary class="policy-item__summary">
+          <span class="policy-item__icon">
+            <img src="images/Dn.png" alt="" />
+          </span>
+          <span class="policy-item__label">
+            <span class="policy-item__title">Reschedule / itinerary change</span>
+            <span class="policy-item__subtitle">Conditions and fees for changing the date or itinerary.</span>
+          </span>
+          <svg class="policy-item__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="policy-item__body">
+          One free reschedule if notified at least 48 hours in advance and subject to availability. Changing destinations or shortening the itinerary may incur an adjustment fee.
+        </div>
+      </details>
+
+      <details class="policy-item policy-item--weather" open>
+        <summary class="policy-item__summary">
+          <span class="policy-item__icon">
+            <img src="images/Cstt.png" alt="" />
+          </span>
+          <span class="policy-item__label">
+            <span class="policy-item__title">Weather policy</span>
+            <span class="policy-item__subtitle">We tier weather conditions to keep you safe and your experience great.</span>
+          </span>
+          <svg class="policy-item__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="policy-item__body">
+          <div class="policy-weather-levels">
+            <details class="policy-level policy-level--safe">
+              <summary class="policy-level__head">
+                <span class="policy-level__icon">
+                  <img src="images/muanhe.png" alt="" />
+                </span>
+                <div class="policy-level__title"><span class="policy-level__label">Level 1:</span><br />Light rain → tour runs</div>
+              </summary>
+              <div class="policy-level__text">We bring umbrellas and raincoats; the itinerary stays on schedule.</div>
+            </details>
+            <details class="policy-level">
+              <summary class="policy-level__head">
+                <span class="policy-level__icon">
+                  <img src="images/muait.png" alt="" />
+                </span>
+                <div class="policy-level__title">Level 2:<br />Moderate/heavy rain → adjust itinerary</div>
+              </summary>
+              <div class="policy-level__text">We prioritize indoor stops and adjust timing to keep things comfortable.</div>
+            </details>
+            <details class="policy-level">
+              <summary class="policy-level__head">
+                <span class="policy-level__icon">
+                  <img src="images/muacucto.png" alt="" />
+                </span>
+                <div class="policy-level__title">Level 3:<br />Severe weather → postpone/cancel</div>
+              </summary>
+              <div class="policy-level__text">Full refund or free reschedule based on your preference.</div>
+            </details>
+          </div>
+        </div>
+      </details>
+
+      <details class="policy-item">
+        <summary class="policy-item__summary">
+          <span class="policy-item__icon">
+            <img src="images/dvks.png" alt="" />
+          </span>
+          <span class="policy-item__label">
+            <span class="policy-item__title">Hotels &amp; third-party services</span>
+            <span class="policy-item__subtitle">Services provided by partners and our scope of responsibility.</span>
+          </span>
+          <svg class="policy-item__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="policy-item__body">
+          For hotel bookings, flights or transfers, Tourguide assists and monitors delivery. However, the service provider remains liable under their own terms.
+        </div>
+      </details>
+
+      <details class="policy-item">
+        <summary class="policy-item__summary">
+          <span class="policy-item__icon">
+            <img src="images/lhht.png" alt="" />
+          </span>
+          <span class="policy-item__label">
+            <span class="policy-item__title">Support contact</span>
+            <span class="policy-item__subtitle">We are here before, during and after your trip.</span>
+          </span>
+          <svg class="policy-item__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="policy-item__body">
+          Hotline/WhatsApp: +84 842 204 679. Email: hello@tourguide.vn. Typical response time is under 30 minutes during business hours.
+        </div>
+      </details>
+    </div>
+
+    <div class="policy-trust">
+      <div class="policy-trust__item">
+        <span class="policy-trust__icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+        </span>
+        <div class="policy-trust__text">
+          <span class="policy-trust__title">Transparent</span>
+          <span class="policy-trust__sub">Clear, simple policy</span>
+        </div>
+      </div>
+      <div class="policy-trust__item">
+        <span class="policy-trust__icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.5 8.5 8 10 4.5-1.5 8-5 8-10V6l-8-4Z"/></svg>
+        </span>
+        <div class="policy-trust__text">
+          <span class="policy-trust__title">Peace of mind</span>
+          <span class="policy-trust__sub">Caring 24/7 support</span>
+        </div>
+      </div>
+      <div class="policy-trust__item">
+        <span class="policy-trust__icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10v12H3V10zM21 10l-2 10h-9l1-7 4-7h2l1 4h3z"/></svg>
+        </span>
+        <div class="policy-trust__text">
+          <span class="policy-trust__title">Flexible</span>
+          <span class="policy-trust__sub">Easy to reschedule</span>
+        </div>
+      </div>
+      <div class="policy-trust__item">
+        <span class="policy-trust__icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+        </span>
+        <div class="policy-trust__text">
+          <span class="policy-trust__title">Safe</span>
+          <span class="policy-trust__sub">Safety comes first</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 2 -->
+  <section class="policy-panel" id="panel-terms" role="tabpanel" hidden>
+    <div class="policy-detail">
+      <aside class="policy-toc">
+        <h2 class="policy-toc__title">Contents</h2>
+        <ol class="policy-toc__list">
+          <li><a href="#t-1" class="is-active">1. Scope</a></li>
+          <li><a href="#t-2">2. Booking confirmation</a></li>
+          <li><a href="#t-3">3. Cancellation, reschedule &amp; refund</a></li>
+          <li><a href="#t-4">4. Itinerary &amp; weather adjustments</a></li>
+          <li><a href="#t-5">5. Customer responsibility</a></li>
+          <li><a href="#t-6">6. Third-party services</a></li>
+          <li><a href="#t-7">7. Limitation of liability</a></li>
+          <li><a href="#t-8">8. Force majeure</a></li>
+          <li><a href="#t-9">9. Privacy</a></li>
+          <li><a href="#t-10">10. General terms</a></li>
+        </ol>
+        <div class="policy-toc__updated">
+          <span>Last updated</span>
+          <strong>May 15, 2024</strong>
+        </div>
+      </aside>
+
+      <article class="policy-terms">
+        <p class="policy-terms__intro">These Terms &amp; Conditions apply to every product and travel service offered by Tourguide through our website, mobile app, email, phone and other channels.</p>
+
+        <section id="t-1">
+          <h2>1. Scope</h2>
+          <p>These Terms &amp; Conditions apply to every product and travel service offered by Tourguide through our website, mobile app, email, phone and other channels.</p>
+        </section>
+
+        <section id="t-2">
+          <h2>2. Booking confirmation</h2>
+          <p>A booking is confirmed once Tourguide sends an email or message with a booking code. The customer is responsible for checking and providing accurate information. Tourguide reserves the right to refuse or cancel a booking when information is invalid.</p>
+        </section>
+
+        <section id="t-3">
+          <h2>3. Cancellation, reschedule &amp; refund</h2>
+          <p>Cancellation, reschedule and refund will follow the policy specific to each product and the timing of the request. Cancellation fees may be deducted as a percentage of the total tour price depending on how far in advance you notify us.</p>
+        </section>
+
+        <section id="t-4">
+          <h2>4. Itinerary &amp; weather adjustments</h2>
+          <p>Tourguide may adjust the itinerary, change stops or transportation when needed to keep guests safe and maintain service quality. In bad weather, our published weather policy is applied to adjust, postpone or refund the tour.</p>
+        </section>
+
+        <section id="t-5">
+          <h2>5. Customer responsibility</h2>
+          <p>Customers are responsible for providing accurate information, respecting the itinerary and local laws at the destination, and keeping personal belongings and documents safe throughout the trip.</p>
+        </section>
+
+        <section id="t-6">
+          <h2>6. Third-party services</h2>
+          <p>Tourguide may use third-party providers (hotels, airlines, transportation, attractions, etc.). We are not liable for the service quality or damages that arise from those providers.</p>
+        </section>
+
+        <section id="t-7">
+          <h2>7. Limitation of liability</h2>
+          <p>Tourguide is not liable for indirect damages, lost opportunity, emotional distress or costs outside the committed service scope, unless required by applicable law.</p>
+        </section>
+
+        <section id="t-8">
+          <h2>8. Force majeure</h2>
+          <p>Tourguide is not liable for disruptions caused by force majeure events such as natural disasters, epidemics, war, strikes, acts of terrorism or government orders that interrupt or cancel the service.</p>
+        </section>
+
+        <section id="t-9">
+          <h2>9. Privacy</h2>
+          <p>We commit to protecting customer personal data according to our privacy policy and only share it with third parties when necessary to deliver the service or when required by law.</p>
+        </section>
+
+        <section id="t-10">
+          <h2>10. General terms</h2>
+          <p>These Terms &amp; Conditions take effect when published. Continued use of the service means the customer accepts the updated terms. Any dispute will be resolved under the laws of Vietnam.</p>
+        </section>
+      </article>
+    </div>
+
+    <label class="policy-agreement">
+      <input type="checkbox" />
+      I have read and agree to the Tourguide Policy and Terms &amp; Conditions
+    </label>
+  </section>
+</main>
+<script>
+  (() => {
+    const tabs = document.querySelectorAll(".policy-tab");
+    const panels = document.querySelectorAll(".policy-panel");
+    const switchTab = (name) => {
+      tabs.forEach((t) => {
+        const active = t.dataset.tab === name;
+        t.classList.toggle("is-active", active);
+        t.setAttribute("aria-selected", active ? "true" : "false");
+      });
+      panels.forEach((p) => {
+        const active = p.id === `panel-${name}`;
+        p.classList.toggle("is-active", active);
+        if (active) p.removeAttribute("hidden");
+        else p.setAttribute("hidden", "");
+      });
+      try {
+        const url = new URL(window.location.href);
+        url.searchParams.set("tab", name);
+        history.replaceState(null, "", url);
+      } catch (_) {}
+    };
+    tabs.forEach((t) => t.addEventListener("click", () => switchTab(t.dataset.tab)));
+
+    const params = new URLSearchParams(window.location.search);
+    const initial = params.get("tab");
+    if (initial === "terms") switchTab("terms");
+
+    const tocLinks = document.querySelectorAll(".policy-toc__list a");
+    tocLinks.forEach((a) => {
+      a.addEventListener("click", () => {
+        tocLinks.forEach((x) => x.classList.remove("is-active"));
+        a.classList.add("is-active");
+      });
+    });
+
+    const langBtn = document.getElementById("lang-btn");
+    const langMenu = document.getElementById("lang-menu");
+    if (langBtn && langMenu) {
+      langBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const open = langMenu.classList.toggle("is-open");
+        langBtn.setAttribute("aria-expanded", open ? "true" : "false");
+      });
+      document.addEventListener("click", (e) => {
+        if (!langMenu.contains(e.target) && e.target !== langBtn) {
+          langMenu.classList.remove("is-open");
+          langBtn.setAttribute("aria-expanded", "false");
+        }
+      });
+      langMenu.querySelectorAll("button[data-lang]").forEach((b) => {
+        b.addEventListener("click", () => {
+          const lang = b.dataset.lang;
+          try { localStorage.setItem("tourguide-language", lang); } catch (_) {}
+          const target = lang === "en" ? "policy-en.html" : "policy-vi.html";
+          const tab = document.querySelector(".policy-tab.is-active");
+          const suffix = tab && tab.dataset.tab === "terms" ? "?tab=terms" : "";
+          window.location.href = target + suffix;
+        });
+      });
+    }
+  })();
+</script>
+    <a class="quick-viber-contact" href="viber://chat?number=%2B842204679" aria-label="Quick contact via Viber at +842204679">
+      <span>Viber</span>
+      <span class="quick-viber-contact__number">+842204679</span>
+    </a>
+</body>
+</html>
