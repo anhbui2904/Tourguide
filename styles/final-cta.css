@@ -78,6 +78,26 @@
   background: rgba(255, 255, 255, 0.12);
 }
 
+.final-cta__btn--telegram {
+  color: #fff;
+  background: #229ed9;
+  box-shadow: 0 8px 16px rgba(8, 27, 48, 0.22);
+}
+
+.final-cta__btn--telegram:hover {
+  filter: brightness(1.05);
+}
+
+.final-cta__btn--viber {
+  color: #fff;
+  background: #7360f2;
+  box-shadow: 0 8px 16px rgba(48, 38, 130, 0.28);
+}
+
+.final-cta__btn--viber:hover {
+  filter: brightness(1.05);
+}
+
 @media (max-width: 600px) {
   .final-cta {
     padding: 1.55rem 0.85rem 2rem;

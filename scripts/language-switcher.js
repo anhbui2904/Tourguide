@@ -72,8 +72,42 @@
       [".site-footer__col:nth-of-type(3) h4", "For partners", "Dành cho đối tác"],
       [".site-footer__col:nth-of-type(3) a:nth-of-type(1)", "About", "Giới thiệu"],
       [".site-footer__col:nth-of-type(3) a:nth-of-type(2)", "Partner with us", "Hợp tác cùng chúng tôi"],
-      [".site-footer__col:nth-of-type(4) h4", "Quick contact", "Liên hệ nhanh"]
+      [".site-footer__col:nth-of-type(4) h4", "Quick contact", "Liên hệ nhanh"],
+      [
+        ".site-footer__col:nth-of-type(4) .footer-quick-rec-jp",
+        "LINE is recommended for Japanese guests",
+        "LINE được khuyên dùng cho khách Nhật"
+      ],
+      [".site-footer__col:nth-of-type(4) .footer-quick-line-cta", "Add us on LINE", "Thêm chúng tôi trên LINE"],
+      [
+        ".site-footer__col:nth-of-type(4) .footer-quick-line-hint",
+        "Scan the QR code on desktop / Tap to open on mobile",
+        "Quét mã QR trên máy tính / Chạm để mở trên điện thoại"
+      ],
+      [".site-footer__col:nth-of-type(4) .footer-quick-chat-apps-label", "Chat apps: ", "Ứng dụng chat: "],
+      [
+        ".site-footer__col:nth-of-type(4) .footer-quick-email-tail",
+        " for detailed requests",
+        " cho các yêu cầu chi tiết"
+      ]
     ]);
+    const quickContactFooter = document.querySelector(".site-footer__col:nth-of-type(4)");
+    if (quickContactFooter && !quickContactFooter.querySelector('a[href="https://t.me/anhbui2904"]')) {
+      const telegramLink = document.createElement("a");
+      telegramLink.href = "https://t.me/anhbui2904";
+      telegramLink.target = "_blank";
+      telegramLink.rel = "noopener noreferrer";
+      telegramLink.textContent = "Telegram";
+
+      const lineLink = [...quickContactFooter.querySelectorAll("a")].find(
+        (link) => link.textContent.trim().toLowerCase() === "line"
+      );
+      if (lineLink) {
+        lineLink.insertAdjacentElement("afterend", telegramLink);
+      } else {
+        quickContactFooter.appendChild(telegramLink);
+      }
+    }
     const timeLabels = document.querySelectorAll(".time-selection__label");
     const labelMap = ["Tonight", "2-3 hours", "Half day", "1 day", "Weekend"];
     const viMap = ["Tối nay", "2-3 giờ", "Nửa ngày", "1 ngày", "Cuối tuần"];
@@ -196,7 +230,7 @@
       [".quick-contact-card dd:nth-of-type(1) a", "Chat now", "Nhắn ngay"],
       [".quick-contact-card dd:nth-of-type(2) a", "Message us", "Nhắn Viber"],
       [".quick-contact-card dd:nth-of-type(3) a", "Add us", "Thêm bạn"],
-      [".quick-contact-card dd:nth-of-type(4) a", "Open chat", "Mở chat"],
+      [".quick-contact-card dd:nth-of-type(4) a", "Telegram", "Telegram"],
       [".quick-contact-card__note", "Best for urgent requests.", "Phù hợp cho yêu cầu gấp."],
       [".contact-faq h2", "Extra info / FAQ", "Thông tin thêm / FAQ"]
     ]);
